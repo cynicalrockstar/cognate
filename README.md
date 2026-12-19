@@ -6,6 +6,11 @@ Includes **Impostor**, a daily puzzle: three words share an ancient root, one on
 
 The site is entirely static: plain HTML/CSS/JS with no build step, plus precomputed JSON.
 
+![Cognate showing "disaster": its line of descent climbs through Middle French desastre, Italian disastro, Latin astrum and Ancient Greek ἄστρον to the Proto-Indo-European root for "star", with the story panel on the right](docs/img/disaster.png)
+
+*"Disaster" is literally a "bad star": the orange line traces it back through Italian and
+Latin to the Proto-Indo-European word for star, surrounded by the rest of that family.*
+
 ## Run it
 
 The built word data (`app/data/`, about 97 MB) is checked in, so you can run the site
