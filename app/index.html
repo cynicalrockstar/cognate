@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cognate — a living map of word ancestry</title>
+<meta name="description" content="Type a word and watch its family tree unfold back through time, then out to every cousin it has across the world's languages.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='5' fill='%23b4531f'/%3E%3Cg stroke='%23b4531f' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M16 11V3M16 21v8M11 16H3M21 16h8'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#panel">Skip to word details</a>
+<header class="bar">
+  <a class="brand" href="#/" aria-label="Cognate home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="5"/><path d="M16 11V3M16 21v8M11 16H3M21 16h8"/></svg>
+    <span>Cognate</span>
+  </a>
+  <form class="search" role="search" autocomplete="off">
+    <label class="sr" for="q">Search for a word</label>
+    <input id="q" type="search" placeholder="Search a word… (guest, salary, window)" spellcheck="false"
+           role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest">
+    <ul id="suggest" role="listbox" hidden></ul>
+  </form>
+  <nav class="nav">
+    <a href="#/impostor" class="pill">Impostor <span class="dot" aria-hidden="true"></span></a>
+    <a href="#/about">About</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="home" class="view home" hidden>
+    <div class="hero">
+      <p class="eyebrow">A living map of word ancestry</p>
+      <h1>Every word has<br>a family.</h1>
+      <p class="lede">Type a word. Watch its lineage climb back thousands of years to its oldest
+        known root, then bloom out to every cousin it has across the world's languages.</p>
+      <form class="search big" role="search" autocomplete="off">
+        <label class="sr" for="q2">Search for a word</label>
+        <input id="q2" type="search" placeholder="Try “guest”" spellcheck="false"
+               role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggest2">
+        <ul id="suggest2" role="listbox" hidden></ul>
+      </form>
+      <p class="tries">Try <span id="tries"></span></p>
+      <a class="daily" href="#/impostor">
+        <strong>Today's Impostor</strong>
+        <span>Three words share an ancient root. One only pretends to. Can you spot it?</span>
+      </a>
+    </div>
+  </section>
+
+  <section id="explore" class="view explore" hidden>
+    <div class="stage" id="stage" aria-label="Family tree">
+      <div class="stage-tools">
+        <button type="button" id="fit" title="Fit tree to screen">Fit</button>
+        <button type="button" id="more" title="Show more of the family">Show more</button>
+        <span id="count" class="count" aria-live="polite"></span>
+      </div>
+      <div class="legend" id="legend" aria-label="Language family colors"></div>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel" tabindex="-1" aria-live="polite"></aside>
+  </section>
+
+  <section id="impostor" class="view impostor" hidden></section>
+  <section id="about" class="view prose" hidden></section>
+  <div id="loading" class="loading" hidden><span></span></div>
+</main>
+
+<footer class="attrib">
+  Etymologies from <a href="https://en.wiktionary.org/">Wiktionary</a> contributors, via
+  <a href="https://kaikki.org/">Wiktextract</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> ·
+  <a href="#/about">How this works</a>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

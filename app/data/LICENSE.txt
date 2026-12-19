@@ -1,0 +1,4 @@
+This directory is derived from Wiktionary (https://en.wiktionary.org/) via
+Wiktextract (https://kaikki.org/). Wiktionary content is (c) Wiktionary
+contributors and licensed CC BY-SA 4.0; this derived dataset is shared under
+the same license: https://creativecommons.org/licenses/by-sa/4.0/

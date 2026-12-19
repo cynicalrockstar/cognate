@@ -1,0 +1,9046 @@
+[
+ {
+  "kin": [
+   "introduce",
+   "inner",
+   "gastronomy"
+  ],
+  "decoy": "astronomy",
+  "score": 11.6,
+  "root": [
+   "ine-pro",
+   "*h₁en",
+   "in"
+  ],
+  "iroot": [
+   "fro",
+   "astronomie",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "slug",
+   "slaughter",
+   "onslaught"
+  ],
+  "decoy": "laughter",
+  "score": 11.0,
+  "root": [
+   "ine-pro",
+   "*slek-",
+   "to beat, pound"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*klek-",
+   "to laugh, cackle"
+  ]
+ },
+ {
+  "kin": [
+   "knit",
+   "orthoepy",
+   "orthodoxy"
+  ],
+  "decoy": "orthodox",
+  "score": 10.85,
+  "root": [
+   "ine-pro",
+   "*ǵónu",
+   "knee"
+  ],
+  "iroot": [
+   "grc",
+   "ὀρθόδοξος",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "side",
+   "offside",
+   "broadside"
+  ],
+  "decoy": "roadside",
+  "score": 10.7,
+  "root": [
+   "ine-pro",
+   "*sēy-",
+   "to linger"
+  ],
+  "iroot": [
+   "en",
+   "roadside",
+   "The area on either side of a road."
+  ]
+ },
+ {
+  "kin": [
+   "version",
+   "convert",
+   "vertebra"
+  ],
+  "decoy": "vertebral",
+  "score": 10.7,
+  "root": [
+   "ine-pro",
+   "*wértetor",
+   "to turn, be turning"
+  ],
+  "iroot": [
+   "en",
+   "vertebral",
+   "Any of the large dorsal scales along the top of a snake's back."
+  ]
+ },
+ {
+  "kin": [
+   "obligation",
+   "ally",
+   "alliance"
+  ],
+  "decoy": "dalliance",
+  "score": 10.7,
+  "root": [
+   "ine-pro",
+   "*leyǵ-",
+   "to bind, tie"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leh₁d-",
+   "to be tired"
+  ]
+ },
+ {
+  "kin": [
+   "islander",
+   "rumen",
+   "aqueous"
+  ],
+  "decoy": "slander",
+  "score": 10.4,
+  "root": [
+   "ine-pro",
+   "*h₂ékʷeh₂",
+   "water"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*skand-",
+   "to jump"
+  ]
+ },
+ {
+  "kin": [
+   "monopoly",
+   "monarchy",
+   "monochrome"
+  ],
+  "decoy": "monarch",
+  "score": 10.4,
+  "root": [
+   "ine-pro",
+   "*món-wo-s",
+   ""
+  ],
+  "iroot": [
+   "grc",
+   "μονάρχης",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "shell",
+   "slipper",
+   "scale"
+  ],
+  "decoy": "slippery",
+  "score": 10.25,
+  "root": [
+   "ine-pro",
+   "*(s)kelH-",
+   "to cut"
+  ],
+  "iroot": [
+   "enm",
+   "slipperie",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "resolution",
+   "lye",
+   "lather"
+  ],
+  "decoy": "solution",
+  "score": 10.15,
+  "root": [
+   "ine-pro",
+   "*lewh₃-",
+   "to wash"
+  ],
+  "iroot": [
+   "la",
+   "solūtiōnem",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "harbor",
+   "ceramic",
+   "carburetor"
+  ],
+  "decoy": "ceramics",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*ker-",
+   "army"
+  ],
+  "iroot": [
+   "en",
+   "ceramics",
+   "The art or science of making ceramic objects."
+  ]
+ },
+ {
+  "kin": [
+   "group",
+   "cripple",
+   "subgroup"
+  ],
+  "decoy": "crippled",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*grewb-",
+   "to warp, bend, crawl"
+  ],
+  "iroot": [
+   "en",
+   "crippled",
+   "Having a less than fully functional limb, or injuries which prevent full mobility."
+  ]
+ },
+ {
+  "kin": [
+   "pen",
+   "pass",
+   "feather"
+  ],
+  "decoy": "feathery",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*peth₂-",
+   "to spread out"
+  ],
+  "iroot": [
+   "en",
+   "feathery",
+   "Someone who roleplays or describes themselves as being a bird or bird-like animal…"
+  ]
+ },
+ {
+  "kin": [
+   "laurel",
+   "asteroid",
+   "asterism"
+  ],
+  "decoy": "steroid",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*bʰol-yo-m",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "steroid",
+   "A class of organic compounds having a structure of seventeen carbon atoms arranged in…"
+  ]
+ },
+ {
+  "kin": [
+   "culture",
+   "colony",
+   "pulley"
+  ],
+  "decoy": "cultured",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*kʷel-",
+   "to move"
+  ],
+  "iroot": [
+   "en",
+   "cultured",
+   "Learned in the ways of civilized society"
+  ]
+ },
+ {
+  "kin": [
+   "computer",
+   "pure",
+   "pious"
+  ],
+  "decoy": "compute",
+  "score": 10.1,
+  "root": [
+   "ine-pro",
+   "*pewH-",
+   "to be clean, pure"
+  ],
+  "iroot": [
+   "la",
+   "computō",
+   "to sum up"
+  ]
+ },
+ {
+  "kin": [
+   "click",
+   "clothe",
+   "clench"
+  ],
+  "decoy": "clothes",
+  "score": 9.95,
+  "root": [
+   "ine-pro",
+   "*gley-",
+   "to glue, stick together"
+  ],
+  "iroot": [
+   "ang",
+   "clāþas",
+   "clothes"
+  ]
+ },
+ {
+  "kin": [
+   "ten",
+   "dick",
+   "thirteen"
+  ],
+  "decoy": "thirteenth",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*déḱm̥",
+   "ten"
+  ],
+  "iroot": [
+   "ang",
+   "þrēottēoþa",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "castle",
+   "forecastle",
+   "castling"
+  ],
+  "decoy": "forecast",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*ḱs-trom",
+   ""
+  ],
+  "iroot": [
+   "gem-pro",
+   "*kastōną",
+   "to throw"
+  ]
+ },
+ {
+  "kin": [
+   "light",
+   "lung",
+   "obliterate"
+  ],
+  "decoy": "literate",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*h₁lengʷʰ-",
+   "to move lightly, effortlessly"
+  ],
+  "iroot": [
+   "la",
+   "lītterātus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "fill",
+   "plain",
+   "complete"
+  ],
+  "decoy": "incomplete",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*pleh₁-",
+   "to fill"
+  ],
+  "iroot": [
+   "la-lat",
+   "incomplētus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "width",
+   "diplomat",
+   "widespread"
+  ],
+  "decoy": "diplomatic",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*dwi-",
+   "two (combining form of *dwóh₁)"
+  ],
+  "iroot": [
+   "hi",
+   "आल",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "minister",
+   "minority",
+   "minus"
+  ],
+  "decoy": "administer",
+  "score": 9.85,
+  "root": [
+   "ine-pro",
+   "*mi-nṓs",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷerH-",
+   "to express approval"
+  ]
+ },
+ {
+  "kin": [
+   "reason",
+   "army",
+   "harmony"
+  ],
+  "decoy": "treason",
+  "score": 9.8,
+  "root": [
+   "ine-pro",
+   "*h₂er-",
+   "to fit, to fix, to put together, to slot"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dédeh₃ti",
+   "to be giving"
+  ]
+ },
+ {
+  "kin": [
+   "move",
+   "motion",
+   "mobile"
+  ],
+  "decoy": "emotion",
+  "score": 9.8,
+  "root": [
+   "ine-pro",
+   "*m(y)ewh₁-",
+   "to move"
+  ],
+  "iroot": [
+   "la",
+   "ēmōtus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "freeze",
+   "frost",
+   "frozen"
+  ],
+  "decoy": "freezer",
+  "score": 9.8,
+  "root": [
+   "ine-pro",
+   "*prews-",
+   "to freeze"
+  ],
+  "iroot": [
+   "en",
+   "freezer",
+   "An appliance or room used to store food or other perishable items at temperatures…"
+  ]
+ },
+ {
+  "kin": [
+   "gloomy",
+   "glitter",
+   "glimpse"
+  ],
+  "decoy": "litter",
+  "score": 9.8,
+  "root": [
+   "ine-pro",
+   "*ǵʰley-",
+   "to shine"
+  ],
+  "iroot": [
+   "enm",
+   "litere",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "cold",
+   "cluster",
+   "keel"
+  ],
+  "decoy": "luster",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*gel-",
+   "to be cold, to freeze"
+  ],
+  "iroot": [
+   "itc-ola",
+   "*loustrom",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "slender",
+   "luge",
+   "slither"
+  ],
+  "decoy": "lender",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*h₃sleydʰ-",
+   "to slip, slide"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lendʰ-",
+   "land, heath"
+  ]
+ },
+ {
+  "kin": [
+   "mind",
+   "game",
+   "summon"
+  ],
+  "decoy": "summons",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*men-",
+   "to think, mind"
+  ],
+  "iroot": [
+   "la-vul",
+   "*summonsa",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "sell",
+   "council",
+   "consult"
+  ],
+  "decoy": "consul",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*selh₁-",
+   "to take"
+  ],
+  "iroot": [
+   "la",
+   "cōnsul",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "break",
+   "fracture",
+   "bracket"
+  ],
+  "decoy": "racket",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*bʰreg-",
+   "to break"
+  ],
+  "iroot": [
+   "frm",
+   "rachasser",
+   "to strike (the ball) back"
+  ]
+ },
+ {
+  "kin": [
+   "mother",
+   "material",
+   "matriarch"
+  ],
+  "decoy": "smother",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*méh₂tēr",
+   "mother"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*smurōną",
+   "to suffocate, strangle"
+  ]
+ },
+ {
+  "kin": [
+   "robber",
+   "ripple",
+   "bathrobe"
+  ],
+  "decoy": "cripple",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*Hrewp-",
+   "to break, tear (up)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*grewb-",
+   "to warp, bend, crawl"
+  ]
+ },
+ {
+  "kin": [
+   "modest",
+   "molding",
+   "module"
+  ],
+  "decoy": "modesty",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*med-os ~ *med-es",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "modestia",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "breast",
+   "bruise",
+   "brusque"
+  ],
+  "decoy": "abreast",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*bʰrews-",
+   "to break"
+  ],
+  "iroot": [
+   "+pre",
+   "en",
+   "on, at"
+  ]
+ },
+ {
+  "kin": [
+   "think",
+   "thought",
+   "dunk"
+  ],
+  "decoy": "though",
+  "score": 9.65,
+  "root": [
+   "ine-pro",
+   "*teng-",
+   "to make wet"
+  ],
+  "iroot": [
+   "non",
+   "*þóh",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "play",
+   "plight",
+   "downplay"
+  ],
+  "decoy": "light",
+  "score": 9.5,
+  "root": [
+   "gmw-pro",
+   "*plehan",
+   "to stand up for"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁lengʷʰ-",
+   "to move lightly, effortlessly"
+  ]
+ },
+ {
+  "kin": [
+   "seven",
+   "eighty",
+   "eightieth"
+  ],
+  "decoy": "weighty",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*septḿ̥",
+   "seven"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*weǵʰ-",
+   "to bring"
+  ]
+ },
+ {
+  "kin": [
+   "evergreen",
+   "either",
+   "aging"
+  ],
+  "decoy": "neither",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*h₂ey-",
+   "vital force, life, age, eternity"
+  ],
+  "iroot": [
+   "+com",
+   "en",
+   "living"
+  ]
+ },
+ {
+  "kin": [
+   "tuft",
+   "tuber",
+   "truffle"
+  ],
+  "decoy": "ruffle",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*tuh₂-bʰ-",
+   ""
+  ],
+  "iroot": [
+   "non",
+   "hrufla",
+   "to graze, scratch"
+  ]
+ },
+ {
+  "kin": [
+   "slight",
+   "slick",
+   "sludge"
+  ],
+  "decoy": "light",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*sleyg-",
+   "to be slick"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁lengʷʰ-",
+   "to move lightly, effortlessly"
+  ]
+ },
+ {
+  "kin": [
+   "warp",
+   "wrapper",
+   "rhapsody"
+  ],
+  "decoy": "rapper",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*werb-",
+   "to turn, bend"
+  ],
+  "iroot": [
+   "en",
+   "rapper",
+   "The knocker of a door."
+  ]
+ },
+ {
+  "kin": [
+   "fly",
+   "flock",
+   "flight"
+  ],
+  "decoy": "light",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*plewk-",
+   "to fly, flow, run"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁lengʷʰ-",
+   "to move lightly, effortlessly"
+  ]
+ },
+ {
+  "kin": [
+   "boat",
+   "bitter",
+   "finally"
+  ],
+  "decoy": "bittern",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*bʰeyd-",
+   "to split"
+  ],
+  "iroot": [
+   "la",
+   "būtiō",
+   "bittern"
+  ]
+ },
+ {
+  "kin": [
+   "range",
+   "earring",
+   "ringtone"
+  ],
+  "decoy": "orange",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*(s)kre-n-gʰ-",
+   ""
+  ],
+  "iroot": [
+   "sa",
+   "नारङ्ग",
+   "orange tree"
+  ]
+ },
+ {
+  "kin": [
+   "rattle",
+   "litre",
+   "decalitre"
+  ],
+  "decoy": "prattle",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*leyH-",
+   "to flow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*brodno-",
+   "to wander about"
+  ]
+ },
+ {
+  "kin": [
+   "railing",
+   "railcar",
+   "monorail"
+  ],
+  "decoy": "ailing",
+  "score": 9.5,
+  "root": [
+   "gmw-pro",
+   "*regulu",
+   "rule"
+  ],
+  "iroot": [
+   "en",
+   "ailing",
+   "An ailment."
+  ]
+ },
+ {
+  "kin": [
+   "please",
+   "unpleasant",
+   "placid"
+  ],
+  "decoy": "pleased",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*pleHk-",
+   "pleasingness, permission"
+  ],
+  "iroot": [
+   "enm",
+   "plesed",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "ground",
+   "playground",
+   "grim"
+  ],
+  "decoy": "grounds",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*gʰrem-",
+   "to roar, rumble"
+  ],
+  "iroot": [
+   "en",
+   "grounds",
+   "Basis or justification for something."
+  ]
+ },
+ {
+  "kin": [
+   "flax",
+   "flagpole",
+   "pliable"
+  ],
+  "decoy": "liable",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*pleḱ-",
+   "to fold, plait, weave"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*liǵ-é-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "skeleton",
+   "shallow",
+   "shoal"
+  ],
+  "decoy": "hallow",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*(s)kelh₁-",
+   "to parch, wither"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*hailagô",
+   "holy one"
+  ]
+ },
+ {
+  "kin": [
+   "driver",
+   "snowdrift",
+   "drift"
+  ],
+  "decoy": "river",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*dʰreybʰ-",
+   "to drive, push"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁reyp-",
+   "to tear, tear down"
+  ]
+ },
+ {
+  "kin": [
+   "league",
+   "ligament",
+   "liable"
+  ],
+  "decoy": "pliable",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*liǵ-é-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*pleḱ-",
+   "to fold, plait, weave"
+  ]
+ },
+ {
+  "kin": [
+   "blink",
+   "bloke",
+   "blight"
+  ],
+  "decoy": "light",
+  "score": 9.5,
+  "root": [
+   "ine-pro",
+   "*bʰleyǵ-",
+   "to shine"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁lengʷʰ-",
+   "to move lightly, effortlessly"
+  ]
+ },
+ {
+  "kin": [
+   "wristwatch",
+   "watchmaker",
+   "watchful"
+  ],
+  "decoy": "matchmaker",
+  "score": 9.45,
+  "root": [
+   "ine-pro",
+   "*woǵ-éye-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mag-",
+   "to knead, work"
+  ]
+ },
+ {
+  "kin": [
+   "people",
+   "public",
+   "population"
+  ],
+  "decoy": "copulation",
+  "score": 9.45,
+  "root": [
+   "ine-pro",
+   "*po-plh₁-o-s",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "copulo",
+   "to join, unite, connect"
+  ]
+ },
+ {
+  "kin": [
+   "name",
+   "noun",
+   "pronoun"
+  ],
+  "decoy": "pronounce",
+  "score": 9.4,
+  "root": [
+   "ine-pro",
+   "*h₁nómn̥",
+   "name"
+  ],
+  "iroot": [
+   "la",
+   "prōnūntiō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "justice",
+   "jury",
+   "abjure"
+  ],
+  "decoy": "injustice",
+  "score": 9.4,
+  "root": [
+   "ine-pro",
+   "*h₂yew-",
+   "straight, upright, right"
+  ],
+  "iroot": [
+   "la",
+   "iniustitia",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "heart",
+   "courage",
+   "sweetheart"
+  ],
+  "decoy": "encourage",
+  "score": 9.4,
+  "root": [
+   "ine-pro",
+   "*ḱḗr",
+   "heart"
+  ],
+  "iroot": [
+   "+pre",
+   "en",
+   "on, at"
+  ]
+ },
+ {
+  "kin": [
+   "weight",
+   "way",
+   "railway"
+  ],
+  "decoy": "eight",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*weǵʰ-",
+   "to bring"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*oḱtṓw",
+   "eight"
+  ]
+ },
+ {
+  "kin": [
+   "eight",
+   "octopus",
+   "octagon"
+  ],
+  "decoy": "weight",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*oḱtṓw",
+   "eight"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*weǵʰ-",
+   "to bring"
+  ]
+ },
+ {
+  "kin": [
+   "tangle",
+   "lure",
+   "loon"
+  ],
+  "decoy": "angle",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*leh₂-",
+   "to bark, howl"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂enk-",
+   "curve, bend"
+  ]
+ },
+ {
+  "kin": [
+   "center",
+   "central",
+   "epicentre"
+  ],
+  "decoy": "enter",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*ḱéntrom",
+   "pointed tool"
+  ],
+  "iroot": [
+   "la",
+   "intrā",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "tell",
+   "tallow",
+   "foretell"
+  ],
+  "decoy": "allow",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*del-",
+   "to count, reckon"
+  ],
+  "iroot": [
+   "la-med",
+   "allocō",
+   "to assign"
+  ]
+ },
+ {
+  "kin": [
+   "night",
+   "midnight",
+   "nocturnal"
+  ],
+  "decoy": "knight",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*nókʷts",
+   "night (or possibly 'evening')"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*kneht",
+   "youth, boy"
+  ]
+ },
+ {
+  "kin": [
+   "flat",
+   "plane",
+   "plantain"
+  ],
+  "decoy": "planet",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*pleth₂-",
+   "to spread, extend"
+  ],
+  "iroot": [
+   "grc",
+   "ἀστέρες πλανῆται",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "right",
+   "rogue",
+   "regular"
+  ],
+  "decoy": "bright",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*h₃reǵ-",
+   "to straighten"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰerHǵ-",
+   "enlighten"
+  ]
+ },
+ {
+  "kin": [
+   "round",
+   "roller",
+   "rash"
+  ],
+  "decoy": "ground",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*Hreth₂-",
+   "to run"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʰrem-",
+   "to roar, rumble"
+  ]
+ },
+ {
+  "kin": [
+   "river",
+   "arrive",
+   "rifle"
+  ],
+  "decoy": "driver",
+  "score": 9.35,
+  "root": [
+   "ine-pro",
+   "*h₁reyp-",
+   "to tear, tear down"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰreybʰ-",
+   "to drive, push"
+  ]
+ },
+ {
+  "kin": [
+   "include",
+   "enclosure",
+   "including"
+  ],
+  "decoy": "closure",
+  "score": 9.25,
+  "root": [
+   "ine-pro",
+   "*(s)kleh₂w-",
+   "nail, hook, pin, key"
+  ],
+  "iroot": [
+   "la",
+   "claudere",
+   "to close"
+  ]
+ },
+ {
+  "kin": [
+   "size",
+   "session",
+   "sedentary"
+  ],
+  "decoy": "obsession",
+  "score": 9.25,
+  "root": [
+   "ine-pro",
+   "*sed-éh₁-ye-ti",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "obsidēre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "full",
+   "flower",
+   "sunflower"
+  ],
+  "decoy": "lower",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*bʰleh₃-",
+   "bloom, flower"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lewk-",
+   "bright"
+  ]
+ },
+ {
+  "kin": [
+   "get",
+   "forget",
+   "gasoline"
+  ],
+  "decoy": "forge",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*gʰed-",
+   "to find"
+  ],
+  "iroot": [
+   "la",
+   "fabrico",
+   "to frame, construct, build"
+  ]
+ },
+ {
+  "kin": [
+   "train",
+   "tractor",
+   "extract"
+  ],
+  "decoy": "strain",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*tregʰ-",
+   "to run, walk"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*strew-",
+   "to spread, strew"
+  ]
+ },
+ {
+  "kin": [
+   "garden",
+   "yard",
+   "urban"
+  ],
+  "decoy": "turban",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*gʰerdʰ-",
+   "to enclose, to encircle"
+  ],
+  "iroot": [
+   "fa-cls",
+   "دلبند",
+   "turban"
+  ]
+ },
+ {
+  "kin": [
+   "grill",
+   "greedy",
+   "yearn"
+  ],
+  "decoy": "greed",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*gʰer-",
+   "to yearn for"
+  ],
+  "iroot": [
+   "en",
+   "greed",
+   "A selfish or excessive desire for more than is needed or deserved, especially of…"
+  ]
+ },
+ {
+  "kin": [
+   "stair",
+   "pigsty",
+   "sty"
+  ],
+  "decoy": "stairs",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*steygʰ-",
+   "to go"
+  ],
+  "iroot": [
+   "en",
+   "stairs",
+   "A contiguous set of steps connecting two floors."
+  ]
+ },
+ {
+  "kin": [
+   "prince",
+   "principle",
+   "primer"
+  ],
+  "decoy": "prime",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*pr-i-is-m̥mos",
+   ""
+  ],
+  "iroot": [
+   "hu",
+   "kocsi",
+   "cart"
+  ]
+ },
+ {
+  "kin": [
+   "row",
+   "rare",
+   "rudder"
+  ],
+  "decoy": "udder",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*h₁reh₁-",
+   "to row"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁ówHdʰr̥",
+   "udder"
+  ]
+ },
+ {
+  "kin": [
+   "rough",
+   "rickety",
+   "rocker"
+  ],
+  "decoy": "trough",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*h₃rewk-",
+   "to dig"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*drukós",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "mediocre",
+   "milieu",
+   "locus"
+  ],
+  "decoy": "locust",
+  "score": 9.2,
+  "root": [
+   "ine-pro",
+   "*stl̥-ko-s",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lek-",
+   "to jump, scuttle along"
+  ]
+ },
+ {
+  "kin": [
+   "course",
+   "rush",
+   "current"
+  ],
+  "decoy": "recurrent",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*ḱers-",
+   "to run"
+  ],
+  "iroot": [
+   "la",
+   "recurrens",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "brother",
+   "bar",
+   "birth"
+  ],
+  "decoy": "brotherly",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*bʰer-",
+   "to bear, carry"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*brōþērlīkaz",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "prophet",
+   "program",
+   "problem"
+  ],
+  "decoy": "prophetic",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*pér",
+   "through"
+  ],
+  "iroot": [
+   "grc",
+   "προφητικός",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "potential",
+   "possess",
+   "despotism"
+  ],
+  "decoy": "possessed",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*pótis",
+   "master, ruler"
+  ],
+  "iroot": [
+   "en",
+   "possessed",
+   "Controlled by evil spirits."
+  ]
+ },
+ {
+  "kin": [
+   "peer",
+   "partial",
+   "portion"
+  ],
+  "decoy": "apportion",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*perh₂-",
+   "to sell"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷerH-",
+   "to express approval"
+  ]
+ },
+ {
+  "kin": [
+   "perform",
+   "frame",
+   "veneer"
+  ],
+  "decoy": "performer",
+  "score": 9.1,
+  "root": [
+   "ine-pro",
+   "*promo-",
+   "in front, forth"
+  ],
+  "iroot": [
+   "en",
+   "performer",
+   "One who performs for, or entertains, an audience."
+  ]
+ },
+ {
+  "kin": [
+   "water",
+   "wet",
+   "wash"
+  ],
+  "decoy": "watery",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*wed-",
+   "to well"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wédōr",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "toothpaste",
+   "pastry",
+   "quash"
+  ],
+  "decoy": "squash",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*(s)kuh₁t-yé-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂ews-",
+   "to become light"
+  ]
+ },
+ {
+  "kin": [
+   "burn",
+   "bronze",
+   "brand"
+  ],
+  "decoy": "brandy",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*bʰrenw-",
+   ""
+  ],
+  "iroot": [
+   "nl",
+   "brandewijn",
+   "burnt wine"
+  ]
+ },
+ {
+  "kin": [
+   "crown",
+   "short",
+   "screen"
+  ],
+  "decoy": "shorts",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*(s)ker-",
+   "to cut off, sever"
+  ],
+  "iroot": [
+   "en",
+   "shorts",
+   "A garment worn over the pelvic area ending above the knees, not covering the entire…"
+  ]
+ },
+ {
+  "kin": [
+   "bishop",
+   "spy",
+   "spice"
+  ],
+  "decoy": "spiced",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*speḱ-",
+   "to see, to look, to observe"
+  ],
+  "iroot": [
+   "en",
+   "spiced",
+   "Having spice added, spicy."
+  ]
+ },
+ {
+  "kin": [
+   "liver",
+   "leave",
+   "goodbye"
+  ],
+  "decoy": "sliver",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*leyp-",
+   "to stick"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kelH-",
+   "to cut"
+  ]
+ },
+ {
+  "kin": [
+   "lust",
+   "loose",
+   "playlist"
+  ],
+  "decoy": "loosen",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*lewh₁-",
+   "to cut off, release"
+  ],
+  "iroot": [
+   "en",
+   "loosen",
+   "To make loose."
+  ]
+ },
+ {
+  "kin": [
+   "angle",
+   "anchor",
+   "oncology"
+  ],
+  "decoy": "tangle",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*h₂enk-",
+   "curve, bend"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leh₂-",
+   "to bark, howl"
+  ]
+ },
+ {
+  "kin": [
+   "song",
+   "singer",
+   "singing"
+  ],
+  "decoy": "singe",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*sengʷʰ-",
+   "to recite"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*senk-",
+   "to burn"
+  ]
+ },
+ {
+  "kin": [
+   "world",
+   "all",
+   "elder"
+  ],
+  "decoy": "welder",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*h₂el-",
+   "to grow, nourish"
+  ],
+  "iroot": [
+   "ga",
+   "origin",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "refresh",
+   "frisk",
+   "fresco"
+  ],
+  "decoy": "frisky",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*preyskos",
+   "fresh, pure"
+  ],
+  "iroot": [
+   "en",
+   "frisky",
+   "Abounding in energy or playfulness."
+  ]
+ },
+ {
+  "kin": [
+   "brook",
+   "broker",
+   "fruiterer"
+  ],
+  "decoy": "broke",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*bʰruHg-",
+   "to enjoy"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰreg-",
+   "to break"
+  ]
+ },
+ {
+  "kin": [
+   "amusing",
+   "amuse",
+   "midge"
+  ],
+  "decoy": "midget",
+  "score": 9.05,
+  "root": [
+   "ine-pro",
+   "*mū-",
+   "fly, mosquito"
+  ],
+  "iroot": [
+   "en",
+   "midget",
+   "A very small thing"
+  ]
+ },
+ {
+  "kin": [
+   "republic",
+   "reality",
+   "realtor"
+  ],
+  "decoy": "public",
+  "score": 8.95,
+  "root": [
+   "ine-pro",
+   "*reh₁ís",
+   "wealth, goods"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*po-plh₁-o-s",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "hell",
+   "lid",
+   "lean"
+  ],
+  "decoy": "shell",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*ḱel-",
+   "to cover"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kelH-",
+   "to cut"
+  ]
+ },
+ {
+  "kin": [
+   "relax",
+   "relish",
+   "slake"
+  ],
+  "decoy": "lake",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*(s)leg-",
+   "to tire out, slacken"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leyg-",
+   "to jump around, run around"
+  ]
+ },
+ {
+  "kin": [
+   "fool",
+   "belly",
+   "budget"
+  ],
+  "decoy": "budge",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*bʰelǵʰ-",
+   "to swell"
+  ],
+  "iroot": [
+   "la",
+   "bulliō",
+   "to bubble, boil"
+  ]
+ },
+ {
+  "kin": [
+   "grain",
+   "kernel",
+   "granite"
+  ],
+  "decoy": "rain",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*ǵerh₂-",
+   "to grow old, to mature"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*regną",
+   "rain"
+  ]
+ },
+ {
+  "kin": [
+   "storm",
+   "snowstorm",
+   "sandstorm"
+  ],
+  "decoy": "stormy",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*(s)twerH-",
+   "to stir up, agitate"
+  ],
+  "iroot": [
+   "ang",
+   "*stormiġ",
+   "stormy"
+  ]
+ },
+ {
+  "kin": [
+   "hatch",
+   "haggle",
+   "hacker"
+  ],
+  "decoy": "thatch",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*keg-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)teg-",
+   "to cover"
+  ]
+ },
+ {
+  "kin": [
+   "cow",
+   "beef",
+   "bovine"
+  ],
+  "decoy": "ovine",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*gʷṓws",
+   "cattle"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂ówis",
+   "sheep"
+  ]
+ },
+ {
+  "kin": [
+   "touch",
+   "toy",
+   "team"
+  ],
+  "decoy": "touché",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*dewk-",
+   "to pull, to draw"
+  ],
+  "iroot": [
+   "fr",
+   "touché",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "eye",
+   "wine",
+   "heaven"
+  ],
+  "decoy": "heave",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*h₂eḱ-",
+   "sharp"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kap-",
+   "to seize, to grab"
+  ]
+ },
+ {
+  "kin": [
+   "stink",
+   "stench",
+   "extinct"
+  ],
+  "decoy": "tench",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*stengʷ-",
+   "to push"
+  ],
+  "iroot": [
+   "la-lat",
+   "tinca",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "master",
+   "mayor",
+   "majority"
+  ],
+  "decoy": "aster",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*méǵh₂s",
+   "big, great"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰol-yo-m",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "match",
+   "maker",
+   "makeshift"
+  ],
+  "decoy": "matcha",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*mag-",
+   "to knead, work"
+  ],
+  "iroot": [
+   "ja",
+   "抹茶",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "pumpkin",
+   "cook",
+   "curry"
+  ],
+  "decoy": "scurry",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*pekʷ-",
+   "to crack, crush (foodstuff), pulverize (grain)"
+  ],
+  "iroot": [
+   "en",
+   "scurry",
+   "A dash."
+  ]
+ },
+ {
+  "kin": [
+   "tone",
+   "tetanus",
+   "overtone"
+  ],
+  "decoy": "stone",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*tén-ye-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*steyh₂-",
+   "to stiffen"
+  ]
+ },
+ {
+  "kin": [
+   "sentence",
+   "sensible",
+   "scent"
+  ],
+  "decoy": "ascent",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*sent-",
+   "to go"
+  ],
+  "iroot": [
+   "en",
+   "ascent",
+   "The act of ascending"
+  ]
+ },
+ {
+  "kin": [
+   "crow",
+   "crane",
+   "cricket"
+  ],
+  "decoy": "crown",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*gerh₂-",
+   "to cry hoarsely"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)ker-",
+   "to cut off, sever"
+  ]
+ },
+ {
+  "kin": [
+   "she",
+   "here",
+   "itself"
+  ],
+  "decoy": "where",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*ḱe-",
+   "this, here"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kʷ-",
+   "The primary interrogative root."
+  ]
+ },
+ {
+  "kin": [
+   "whisker",
+   "weasel",
+   "virus"
+  ],
+  "decoy": "easel",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*weys-",
+   "to raise, increase"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*asil",
+   "donkey"
+  ]
+ },
+ {
+  "kin": [
+   "host",
+   "hospital",
+   "guest"
+  ],
+  "decoy": "ghost",
+  "score": 8.9,
+  "root": [
+   "ine-pro",
+   "*gʰóstis",
+   "guest"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ǵʰéysdos",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "brochure",
+   "broccoli",
+   "broach"
+  ],
+  "decoy": "roach",
+  "score": 8.9,
+  "root": [
+   "cel-pro",
+   "*brokkos",
+   "badger"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₃rewk-",
+   "to dig"
+  ]
+ },
+ {
+  "kin": [
+   "see",
+   "second",
+   "socialism"
+  ],
+  "decoy": "socialist",
+  "score": 8.85,
+  "root": [
+   "ine-pro",
+   "*sekʷ-",
+   "to follow"
+  ],
+  "iroot": [
+   "en",
+   "socialist",
+   "One who supports or advocates socialism."
+  ]
+ },
+ {
+  "kin": [
+   "communism",
+   "commoner",
+   "communal"
+  ],
+  "decoy": "communist",
+  "score": 8.85,
+  "root": [
+   "ine-pro",
+   "*ḱom-moy-ni-",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "commūne",
+   "community, state"
+  ]
+ },
+ {
+  "kin": [
+   "transport",
+   "porter",
+   "portico"
+  ],
+  "decoy": "reporter",
+  "score": 8.8,
+  "root": [
+   "ine-pro",
+   "*pr̥tós",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "reportāre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "sad",
+   "sanity",
+   "sanitation"
+  ],
+  "decoy": "insanity",
+  "score": 8.8,
+  "root": [
+   "ine-pro",
+   "*seh₂-",
+   "to satiate"
+  ],
+  "iroot": [
+   "la",
+   "īnsānus",
+   "unsound in mind"
+  ]
+ },
+ {
+  "kin": [
+   "deter",
+   "describe",
+   "derive"
+  ],
+  "decoy": "scribe",
+  "score": 8.8,
+  "root": [
+   "ine-pro",
+   "*de",
+   "to, towards"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kréybʰ-e-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "meaning",
+   "noodle",
+   "mistress"
+  ],
+  "decoy": "stress",
+  "score": 8.8,
+  "root": [
+   "ine-pro",
+   "*mey-",
+   "to attach, bind, strengthen"
+  ],
+  "iroot": [
+   "la",
+   "distringō",
+   "to stretch out"
+  ]
+ },
+ {
+  "kin": [
+   "retrieve",
+   "trope",
+   "thrive"
+  ],
+  "decoy": "rope",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*trep-",
+   "to turn"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁roypnós",
+   "strap, band, rope"
+  ]
+ },
+ {
+  "kin": [
+   "random",
+   "earn",
+   "orogeny"
+  ],
+  "decoy": "learn",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*h₃er-",
+   "to move, to stir"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leys-",
+   "to trace, to track"
+  ]
+ },
+ {
+  "kin": [
+   "quay",
+   "hedge",
+   "hatchery"
+  ],
+  "decoy": "edge",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*kagʰ-",
+   "to hold, keep"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂eḱ-",
+   "sharp"
+  ]
+ },
+ {
+  "kin": [
+   "hunger",
+   "heel",
+   "hock"
+  ],
+  "decoy": "wheel",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*kenk-",
+   "to feel hunger"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kʷekʷlóm",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "summit",
+   "survive",
+   "over"
+  ],
+  "decoy": "cover",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*úp",
+   "above"
+  ],
+  "iroot": [
+   "la",
+   "cooperiō",
+   "to cover completely"
+  ]
+ },
+ {
+  "kin": [
+   "bear",
+   "keyboard",
+   "cupboard"
+  ],
+  "decoy": "beard",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*bʰerH-",
+   "to pierce"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰardʰeh₂",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "lock",
+   "gridlock",
+   "forelock"
+  ],
+  "decoy": "clock",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*lewg-",
+   "to bend"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*klukkwōną",
+   "to cluck"
+  ]
+ },
+ {
+  "kin": [
+   "hair",
+   "maidenhair",
+   "hoodwink"
+  ],
+  "decoy": "chair",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*kes-",
+   "to scrape, comb"
+  ],
+  "iroot": [
+   "la",
+   "fala",
+   "scaffolding, wooden siege tower"
+  ]
+ },
+ {
+  "kin": [
+   "home",
+   "hamlet",
+   "haunt"
+  ],
+  "decoy": "aunt",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*ḱóymos",
+   "village, home, household"
+  ],
+  "iroot": [
+   "la",
+   "amita",
+   "father's sister"
+  ]
+ },
+ {
+  "kin": [
+   "star",
+   "disaster",
+   "sterling"
+  ],
+  "decoy": "start",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*h₂eh₁s-",
+   "to burn, glow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)ter-",
+   "stiff"
+  ]
+ },
+ {
+  "kin": [
+   "read",
+   "reverie",
+   "proofread"
+  ],
+  "decoy": "bread",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*Hreh₁dʰ-",
+   "to think"
+  ],
+  "iroot": [
+   "+suf",
+   "en",
+   "remains"
+  ]
+ },
+ {
+  "kin": [
+   "ride",
+   "dealer",
+   "roadrunner"
+  ],
+  "decoy": "pride",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*Hreydʰ-",
+   "to ride"
+  ],
+  "iroot": [
+   "ML.",
+   "lampreda",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "block",
+   "balcony",
+   "plank"
+  ],
+  "decoy": "lock",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*bʰelǵ-",
+   "to balk, beam"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lewg-",
+   "to bend"
+  ]
+ },
+ {
+  "kin": [
+   "room",
+   "bedroom",
+   "bathroom"
+  ],
+  "decoy": "broom",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*(H)rewH-",
+   "to dig out, to root"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰrem-",
+   "to make noise"
+  ]
+ },
+ {
+  "kin": [
+   "base",
+   "become",
+   "vent"
+  ],
+  "decoy": "event",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*gʷem-",
+   "to come, to step"
+  ],
+  "iroot": [
+   "la",
+   "ēveniō",
+   "happen, fall out, come out"
+  ]
+ },
+ {
+  "kin": [
+   "shave",
+   "scab",
+   "shabby"
+  ],
+  "decoy": "have",
+  "score": 8.75,
+  "root": [
+   "ine-pro",
+   "*skabʰ-",
+   "to scratch, scrape"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kap-",
+   "to seize, to grab"
+  ]
+ },
+ {
+  "kin": [
+   "ruler",
+   "region",
+   "source"
+  ],
+  "decoy": "resource",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*h₃réǵeti",
+   "to be straightening, to be setting upright"
+  ],
+  "iroot": [
+   "la",
+   "resurgō",
+   "to rise again"
+  ]
+ },
+ {
+  "kin": [
+   "person",
+   "accent",
+   "prosody"
+  ],
+  "decoy": "personal",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*próti",
+   "towards"
+  ],
+  "iroot": [
+   "la-lat",
+   "persōnālis",
+   "of a person, personly"
+  ]
+ },
+ {
+  "kin": [
+   "food",
+   "father",
+   "fur"
+  ],
+  "decoy": "fatherly",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*peh₂-",
+   "to protect, to ward"
+  ],
+  "iroot": [
+   "ang",
+   "fæderlīċe",
+   "in a fatherly way, as a father"
+  ]
+ },
+ {
+  "kin": [
+   "strong",
+   "strength",
+   "district"
+  ],
+  "decoy": "strict",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*strengʰ-",
+   "to twist"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*strig-tós",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "fillet",
+   "filament",
+   "filigree"
+  ],
+  "decoy": "lament",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*gʷʰiH-(s-)lo-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leh₂-",
+   "to bark, howl"
+  ]
+ },
+ {
+  "kin": [
+   "barber",
+   "burbot",
+   "beardless"
+  ],
+  "decoy": "barberry",
+  "score": 8.65,
+  "root": [
+   "ine-pro",
+   "*bʰardʰéh₂",
+   "beard"
+  ],
+  "iroot": [
+   "ar",
+   "بَرْبَارِيس",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "agree",
+   "grace",
+   "gratuitous"
+  ],
+  "decoy": "race",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*gʷerH-",
+   "to express approval"
+  ],
+  "iroot": [
+   "itc-pro",
+   "*razdō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "steam",
+   "duty",
+   "down"
+  ],
+  "decoy": "team",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*dʰewh₂-",
+   "smoke"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dewk-",
+   "to pull, to draw"
+  ]
+ },
+ {
+  "kin": [
+   "kill",
+   "quail",
+   "nonkilling"
+  ],
+  "decoy": "skill",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*gʷelH-",
+   "to throw, reach, pierce"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kelH-",
+   "to cut"
+  ]
+ },
+ {
+  "kin": [
+   "link",
+   "hyperlink",
+   "flinch"
+  ],
+  "decoy": "blink",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*kleng-",
+   "to bend, turn, wind, twist"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰleyǵ-",
+   "to shine"
+  ]
+ },
+ {
+  "kin": [
+   "oral",
+   "ossuary",
+   "ossify"
+  ],
+  "decoy": "coral",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*h₁óh₃s",
+   "mouth"
+  ],
+  "iroot": [
+   "grc",
+   "κοράλλιον",
+   "coral"
+  ]
+ },
+ {
+  "kin": [
+   "back",
+   "bitch",
+   "banquet"
+  ],
+  "decoy": "itch",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*bʰeg-",
+   "to break"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*jukkjan",
+   "to itch"
+  ]
+ },
+ {
+  "kin": [
+   "fix",
+   "ditch",
+   "suffix"
+  ],
+  "decoy": "itch",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*dʰeygʷ-",
+   "to stick into, pierce"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*jukkjan",
+   "to itch"
+  ]
+ },
+ {
+  "kin": [
+   "serve",
+   "hero",
+   "sort"
+  ],
+  "decoy": "heron",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*ser-",
+   "to flow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)ḱrey-",
+   "to scream, screech"
+  ]
+ },
+ {
+  "kin": [
+   "land",
+   "motherland",
+   "homeland"
+  ],
+  "decoy": "gland",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*lendʰ-",
+   "land, heath"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷl̥h₂-nd⁽ʰ⁾-is",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "learn",
+   "last",
+   "lessen"
+  ],
+  "decoy": "earn",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*leys-",
+   "to trace, to track"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₃er-",
+   "to move, to stir"
+  ]
+ },
+ {
+  "kin": [
+   "watch",
+   "wake",
+   "waiter"
+  ],
+  "decoy": "awake",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*weǵ-",
+   "to be lively, awake"
+  ],
+  "iroot": [
+   "+af",
+   "en",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "wear",
+   "tiny",
+   "referee"
+  ],
+  "decoy": "swear",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*wer-",
+   "to burn"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*swer-",
+   "to ache"
+  ]
+ },
+ {
+  "kin": [
+   "very",
+   "warlock",
+   "veracity"
+  ],
+  "decoy": "every",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*weh₁-",
+   "true"
+  ],
+  "iroot": [
+   "ang",
+   "ǣfre ǣlċ",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "abandon",
+   "phonology",
+   "fable"
+  ],
+  "decoy": "able",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*bʰeh₂-",
+   "to shine, glow light"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʰeh₁bʰ-",
+   "to grab, take"
+  ]
+ },
+ {
+  "kin": [
+   "stone",
+   "stain",
+   "whetstone"
+  ],
+  "decoy": "tone",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*steyh₂-",
+   "to stiffen"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*tén-ye-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "horn",
+   "shoehorn",
+   "cerebellum"
+  ],
+  "decoy": "thorn",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*ḱerh₂-",
+   "head, top"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*tr̥nós",
+   "sharp, stiff"
+  ]
+ },
+ {
+  "kin": [
+   "stall",
+   "stout",
+   "stalker"
+  ],
+  "decoy": "tall",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*stel-",
+   "to put, to place"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dol-",
+   "calculation, fraud"
+  ]
+ },
+ {
+  "kin": [
+   "study",
+   "obtuse",
+   "contusion"
+  ],
+  "decoy": "stud",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*(s)tewd-",
+   "to push, to hit"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*stut-",
+   "prop, support"
+  ]
+ },
+ {
+  "kin": [
+   "tent",
+   "temporal",
+   "retain"
+  ],
+  "decoy": "tenth",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*ten-",
+   "to stretch, extend"
+  ],
+  "iroot": [
+   "enm",
+   "tenth",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "good",
+   "together",
+   "gather"
+  ],
+  "decoy": "goods",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*gʰedʰ-",
+   "to join"
+  ],
+  "iroot": [
+   "en",
+   "goods",
+   "That which is produced, then traded, bought or sold, then finally consumed."
+  ]
+ },
+ {
+  "kin": [
+   "wing",
+   "fan",
+   "atmosphere"
+  ],
+  "decoy": "swing",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*h₂weh₁-",
+   "to blow (of wind)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*swenk-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "take",
+   "contact",
+   "taxpayer"
+  ],
+  "decoy": "stake",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*teh₂g-",
+   "to touch"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*stog-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "answer",
+   "swear",
+   "serious"
+  ],
+  "decoy": "wear",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*swer-",
+   "to ache"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wer-",
+   "to burn"
+  ]
+ },
+ {
+  "kin": [
+   "love",
+   "believe",
+   "lovable"
+  ],
+  "decoy": "clove",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*lewbʰ-",
+   "to desire, covet, want (someone or something)"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*klubō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "peace",
+   "fair",
+   "pacify"
+  ],
+  "decoy": "fairy",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*peh₂ḱ-",
+   "to join, to attach"
+  ],
+  "iroot": [
+   "la",
+   "fāta",
+   "prediction"
+  ]
+ },
+ {
+  "kin": [
+   "brush",
+   "toothbrush",
+   "paintbrush"
+  ],
+  "decoy": "rush",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*bʰérs-ti-s ~ *bʰr̥s-tí-s",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱers-",
+   "to run"
+  ]
+ },
+ {
+  "kin": [
+   "spelling",
+   "spool",
+   "mundane"
+  ],
+  "decoy": "pool",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*(s)pel-",
+   "to say aloud, recite"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bōlos",
+   "bog, marsh"
+  ]
+ },
+ {
+  "kin": [
+   "frank",
+   "francium",
+   "frenchify"
+  ],
+  "decoy": "rank",
+  "score": 8.6,
+  "root": [
+   "gem-pro",
+   "*frankô",
+   "spear, javelin"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₃reǵ-",
+   "to straighten"
+  ]
+ },
+ {
+  "kin": [
+   "spread",
+   "fry",
+   "spurt"
+  ],
+  "decoy": "spur",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*(s)per-",
+   "to strew, spread, sprinkle"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sperH-",
+   "to kick"
+  ]
+ },
+ {
+  "kin": [
+   "arch",
+   "arsonist",
+   "arcade"
+  ],
+  "decoy": "march",
+  "score": 8.6,
+  "root": [
+   "ine-pro",
+   "*h₂erkʷos",
+   "bow, arrow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mórǵs",
+   "boundary, border"
+  ]
+ },
+ {
+  "kin": [
+   "king",
+   "gender",
+   "mankind"
+  ],
+  "decoy": "engender",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*ǵenh₁-",
+   "to produce"
+  ],
+  "iroot": [
+   "la",
+   "ingenero",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "suburb",
+   "vervain",
+   "verbena"
+  ],
+  "decoy": "suburban",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*werbʰ-",
+   "to enclose"
+  ],
+  "iroot": [
+   "la",
+   "suburbanus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "horse",
+   "charge",
+   "chariot"
+  ],
+  "decoy": "recharge",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*ḱr̥sós",
+   "vehicle, literally runner"
+  ],
+  "iroot": [
+   "fro",
+   "rechargier",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "habit",
+   "enable",
+   "javelin"
+  ],
+  "decoy": "amenable",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*gʰeh₁bʰ-",
+   "to grab, take"
+  ],
+  "iroot": [
+   "fro",
+   "amener",
+   "to bring or lead, fetch in or to"
+  ]
+ },
+ {
+  "kin": [
+   "eat",
+   "fret",
+   "edible"
+  ],
+  "decoy": "credible",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*h₁ed-",
+   "to eat"
+  ],
+  "iroot": [
+   "la",
+   "crēdibilis",
+   "worthy of belief"
+  ]
+ },
+ {
+  "kin": [
+   "long",
+   "length",
+   "linger"
+  ],
+  "decoy": "lengthen",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*dlongʰos",
+   "long"
+  ],
+  "iroot": [
+   "en",
+   "lengthen",
+   "To make longer, to extend the length of."
+  ]
+ },
+ {
+  "kin": [
+   "history",
+   "wizard",
+   "idea"
+  ],
+  "decoy": "wizardry",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*weyd-",
+   "to see"
+  ],
+  "iroot": [
+   "en",
+   "wizardry",
+   "The art of a wizard"
+  ]
+ },
+ {
+  "kin": [
+   "throne",
+   "dare",
+   "infirmary"
+  ],
+  "decoy": "dethrone",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*dʰer-",
+   "to support"
+  ],
+  "iroot": [
+   "en",
+   "dethrone",
+   "To depose"
+  ]
+ },
+ {
+  "kin": [
+   "tender",
+   "tardy",
+   "retard"
+  ],
+  "decoy": "retarded",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*ter-",
+   "tender, weak"
+  ],
+  "iroot": [
+   "en",
+   "retarded",
+   "Delayed"
+  ]
+ },
+ {
+  "kin": [
+   "seed",
+   "season",
+   "sow"
+  ],
+  "decoy": "seasonal",
+  "score": 8.5,
+  "root": [
+   "ine-pro",
+   "*seh₁-",
+   "to impress, insert"
+  ],
+  "iroot": [
+   "en",
+   "seasonal",
+   "Anything that is seasonal, such as a financial trend, a product for sale, or an employee."
+  ]
+ },
+ {
+  "kin": [
+   "cast",
+   "overcast",
+   "outcast"
+  ],
+  "decoy": "caste",
+  "score": 8.45,
+  "root": [
+   "gem-pro",
+   "*kastōną",
+   "to throw"
+  ],
+  "iroot": [
+   "en",
+   "caste",
+   "Any of the hereditary social classes and subclasses of South Asian societies or…"
+  ]
+ },
+ {
+  "kin": [
+   "yoke",
+   "joint",
+   "subjugate"
+  ],
+  "decoy": "yokel",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*yewg-",
+   "to join, to yoke, to tie together"
+  ],
+  "iroot": [
+   "de",
+   "Jokel",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "weird",
+   "vertex",
+   "password"
+  ],
+  "decoy": "weir",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*wert-",
+   "to turn, to rotate, spin"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wer-",
+   "to burn"
+  ]
+ },
+ {
+  "kin": [
+   "three",
+   "trinket",
+   "tern"
+  ],
+  "decoy": "stern",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*tréyes",
+   "three"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ster-",
+   "barren, infertile"
+  ]
+ },
+ {
+  "kin": [
+   "quarrel",
+   "forty",
+   "fortieth"
+  ],
+  "decoy": "fort",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*kʷetwóres",
+   "four"
+  ],
+  "iroot": [
+   "frm",
+   "fort",
+   "strong"
+  ]
+ },
+ {
+  "kin": [
+   "shine",
+   "sunshine",
+   "stencil"
+  ],
+  "decoy": "shin",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*(s)ḱeh₁y-",
+   "to shine, shimmer"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*skinō",
+   "plate"
+  ]
+ },
+ {
+  "kin": [
+   "lake",
+   "skylark",
+   "likewise"
+  ],
+  "decoy": "flake",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*leyg-",
+   "to jump around, run around"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*pleh₂-",
+   "flat"
+  ]
+ },
+ {
+  "kin": [
+   "wipe",
+   "whiplash",
+   "waiver"
+  ],
+  "decoy": "swipe",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*weyp-",
+   "to vibrate, tremble, oscillate"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sweyb-",
+   "to bend, turn, swerve, sway, swing, sweep"
+  ]
+ },
+ {
+  "kin": [
+   "foot",
+   "pawn",
+   "fetter"
+  ],
+  "decoy": "spawn",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*ped-",
+   "to walk, to step"
+  ],
+  "iroot": [
+   "la",
+   "expandere",
+   "stretch out"
+  ]
+ },
+ {
+  "kin": [
+   "day",
+   "fever",
+   "darling"
+  ],
+  "decoy": "ever",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*dʰegʷʰ-",
+   "to burn"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leyp-",
+   "to stick"
+  ]
+ },
+ {
+  "kin": [
+   "board",
+   "barley",
+   "farsighted"
+  ],
+  "decoy": "boar",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*bʰers-",
+   "top, tip, point"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*bair",
+   "boar"
+  ]
+ },
+ {
+  "kin": [
+   "pocket",
+   "smallpox",
+   "pinch"
+  ],
+  "decoy": "inch",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*bew-",
+   "to blow, swell"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁eni-sth₂-ih₂",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "smile",
+   "mirror",
+   "miracle"
+  ],
+  "decoy": "mile",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*smey-",
+   "to laugh"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*peth₂-",
+   "to spread out"
+  ]
+ },
+ {
+  "kin": [
+   "amazing",
+   "amaze",
+   "manacle"
+  ],
+  "decoy": "maze",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*(s)meh₂-",
+   "to beckon, signal"
+  ],
+  "iroot": [
+   "ang",
+   "*mæs",
+   "delusion, bewilderment"
+  ]
+ },
+ {
+  "kin": [
+   "tape",
+   "tampon",
+   "videotape"
+  ],
+  "decoy": "taper",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*deh₂p-",
+   "to sacrifice"
+  ],
+  "iroot": [
+   "grc",
+   "πάπυρος",
+   "papyrus"
+  ]
+ },
+ {
+  "kin": [
+   "year",
+   "hour",
+   "yesteryear"
+  ],
+  "decoy": "yearn",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*yóh₁r̥",
+   "year"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʰer-",
+   "to yearn for"
+  ]
+ },
+ {
+  "kin": [
+   "shoot",
+   "bedsheet",
+   "shutter"
+  ],
+  "decoy": "shoo",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*(s)kewd-",
+   "to advance, push"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱe-",
+   "this, here"
+  ]
+ },
+ {
+  "kin": [
+   "little",
+   "lout",
+   "loiter"
+  ],
+  "decoy": "clout",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*lewd-",
+   "to crouch, duck, bend"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gelewdos",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "welcome",
+   "will",
+   "volatile"
+  ],
+  "decoy": "swill",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*welh₁-",
+   "to choose"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*swel-",
+   "to smolder"
+  ]
+ },
+ {
+  "kin": [
+   "class",
+   "clear",
+   "calendar"
+  ],
+  "decoy": "lass",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*kelh₁-",
+   "to call out to"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lēyd-",
+   "to let, subside"
+  ]
+ },
+ {
+  "kin": [
+   "lead",
+   "float",
+   "flutter"
+  ],
+  "decoy": "plead",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*plewd-",
+   "to fly, flow, run"
+  ],
+  "iroot": [
+   "fro",
+   "plaider",
+   "to plead, offer a plea"
+  ]
+ },
+ {
+  "kin": [
+   "space",
+   "spatial",
+   "cyberspace"
+  ],
+  "decoy": "pace",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*(s)peh₂-",
+   "to draw, violently set in motion"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*peth₂-",
+   "to spread out"
+  ]
+ },
+ {
+  "kin": [
+   "bridle",
+   "braid",
+   "breadcrust"
+  ],
+  "decoy": "raid",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*bʰrēḱ-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*Hreydʰ-",
+   "to ride"
+  ]
+ },
+ {
+  "kin": [
+   "cram",
+   "crotch",
+   "creek"
+  ],
+  "decoy": "reek",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*ger-",
+   "to scrape"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*rowgi-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "sparkling",
+   "sparkle",
+   "spunk"
+  ],
+  "decoy": "punk",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*sp(h)erag-",
+   ""
+  ],
+  "iroot": [
+   "unm",
+   "punkw",
+   "dust"
+  ]
+ },
+ {
+  "kin": [
+   "pill",
+   "pestle",
+   "pellet"
+  ],
+  "decoy": "spill",
+  "score": 8.45,
+  "root": [
+   "ine-pro",
+   "*pis-tlo-m",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)pel-",
+   "to say aloud, recite"
+  ]
+ },
+ {
+  "kin": [
+   "strange",
+   "ecstasy",
+   "eclipse"
+  ],
+  "decoy": "range",
+  "score": 8.35,
+  "root": [
+   "ine-pro",
+   "*h₁eǵʰ",
+   "out"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kre-n-gʰ-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "wood",
+   "fact",
+   "donkey"
+  ],
+  "decoy": "woody",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*dʰeh₁-",
+   "to do"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*weh₂t-",
+   "excited, inspired"
+  ]
+ },
+ {
+  "kin": [
+   "stop",
+   "stuff",
+   "stupor"
+  ],
+  "decoy": "tuff",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*(s)tewp-",
+   "to push, to stick"
+  ],
+  "iroot": [
+   "la",
+   "tōfus",
+   "stone"
+  ]
+ },
+ {
+  "kin": [
+   "powder",
+   "leather",
+   "fold"
+  ],
+  "decoy": "old",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*pel-",
+   "to cover, to wrap"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂el-",
+   "to grow, nourish"
+  ]
+ },
+ {
+  "kin": [
+   "work",
+   "organ",
+   "network"
+  ],
+  "decoy": "works",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*werǵ-",
+   "to make"
+  ],
+  "iroot": [
+   "en",
+   "works",
+   "A factory or factories, or a similar collection(s) of industrial facilities."
+  ]
+ },
+ {
+  "kin": [
+   "coat",
+   "sugarcoat",
+   "petticoat"
+  ],
+  "decoy": "coati",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*gʷewd-",
+   ""
+  ],
+  "iroot": [
+   "tpw",
+   "kua'ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "rise",
+   "sunrise",
+   "rear"
+  ],
+  "decoy": "ear",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*h₁rey-",
+   "to rise, arise"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂eḱ-",
+   "sharp"
+  ]
+ },
+ {
+  "kin": [
+   "lay",
+   "lagoon",
+   "lacuna"
+  ],
+  "decoy": "play",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*lókus",
+   "lake, pond"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*plehan",
+   "to stand up for"
+  ]
+ },
+ {
+  "kin": [
+   "weed",
+   "wage",
+   "mortgage"
+  ],
+  "decoy": "age",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*wedʰ-",
+   "to lead, conduct"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂eyu-",
+   "vital force"
+  ]
+ },
+ {
+  "kin": [
+   "give",
+   "pardon",
+   "forgive"
+  ],
+  "decoy": "ogive",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*gʰebʰ-",
+   "to give"
+  ],
+  "iroot": [
+   "fro",
+   "ogive",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "button",
+   "bug",
+   "beat"
+  ],
+  "decoy": "eat",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*bʰew-",
+   "to blow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁ed-",
+   "to eat"
+  ]
+ },
+ {
+  "kin": [
+   "note",
+   "neat",
+   "footnote"
+  ],
+  "decoy": "eat",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*newd-",
+   "to seize"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁ed-",
+   "to eat"
+  ]
+ },
+ {
+  "kin": [
+   "silly",
+   "salon",
+   "insult"
+  ],
+  "decoy": "salo",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*sel-",
+   "jump, spring"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sed-",
+   "to sit"
+  ]
+ },
+ {
+  "kin": [
+   "air",
+   "extinguish",
+   "effort"
+  ],
+  "decoy": "hair",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*h₂ews-",
+   "to become light"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kes-",
+   "to scrape, comb"
+  ]
+ },
+ {
+  "kin": [
+   "speed",
+   "spare",
+   "prosper"
+  ],
+  "decoy": "pare",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*speh₁-",
+   "to succeed, to prosper"
+  ],
+  "iroot": [
+   "hu",
+   "kocsi",
+   "cart"
+  ]
+ },
+ {
+  "kin": [
+   "demon",
+   "timer",
+   "spacetime"
+  ],
+  "decoy": "demo",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*déh₂i-mō ~ *dh₂i-mn-és",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "dēmōnstrāre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "about",
+   "thermostat",
+   "thermal"
+  ],
+  "decoy": "bout",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*gʷʰer-",
+   "to be warm"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰewgʰ-",
+   "to bend"
+  ]
+ },
+ {
+  "kin": [
+   "green",
+   "grass",
+   "grow"
+  ],
+  "decoy": "growl",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*gʰreh₁-",
+   "to grow (of plants?)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʰer-",
+   "to yearn for"
+  ]
+ },
+ {
+  "kin": [
+   "one",
+   "someone",
+   "everyone"
+  ],
+  "decoy": "bone",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*h₁óynos",
+   "one"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰeyh₂-",
+   "to shake, tremble"
+  ]
+ },
+ {
+  "kin": [
+   "shit",
+   "skittish",
+   "dipshit"
+  ],
+  "decoy": "shits",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*skeyd-",
+   "to split, to divide"
+  ],
+  "iroot": [
+   "en",
+   "shits",
+   "Synonym of diarrhea."
+  ]
+ },
+ {
+  "kin": [
+   "and",
+   "ancient",
+   "weekend"
+  ],
+  "decoy": "hand",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*h₂ent-",
+   "face"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*handuz",
+   "hand"
+  ]
+ },
+ {
+  "kin": [
+   "sky",
+   "hide",
+   "shun"
+  ],
+  "decoy": "chide",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*(s)kewH-",
+   "to cover, conceal, hide"
+  ],
+  "iroot": [
+   "ang",
+   "ċīdan",
+   "to chide, reprove, rebuke"
+  ]
+ },
+ {
+  "kin": [
+   "ovum",
+   "ovary",
+   "eastern"
+  ],
+  "decoy": "vary",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*h₂ew-",
+   "to enjoy"
+  ],
+  "iroot": [
+   "la",
+   "varius",
+   "manifold, diverse, various, parti-colored, variegated, also changing, changeable…"
+  ]
+ },
+ {
+  "kin": [
+   "meat",
+   "motley",
+   "voicemail"
+  ],
+  "decoy": "eat",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*meh₂d-",
+   "to be wet, to become wet"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁ed-",
+   "to eat"
+  ]
+ },
+ {
+  "kin": [
+   "grit",
+   "greeting",
+   "gruel"
+  ],
+  "decoy": "grue",
+  "score": 8.3,
+  "root": [
+   "ine-pro",
+   "*gʰrewd- ~ *gʰr-eu-d- ~ *gʷrod-",
+   ""
+  ],
+  "iroot": [
+   "gem-pro",
+   "*grūwijaną",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "ash",
+   "asterisk",
+   "potash"
+  ],
+  "decoy": "asterism",
+  "score": 8.25,
+  "root": [
+   "ine-pro",
+   "*h₂eHs-",
+   "to be dry, to dry"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰol-yo-m",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "beverage",
+   "bib",
+   "imbibe"
+  ],
+  "decoy": "leverage",
+  "score": 8.25,
+  "root": [
+   "ine-pro",
+   "*peh₃-",
+   "to drink"
+  ],
+  "iroot": [
+   "fr",
+   "lever",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "stroke",
+   "streak",
+   "trickle"
+  ],
+  "decoy": "trick",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*streyg-",
+   "to stroke, rub, strike"
+  ],
+  "iroot": [
+   "la",
+   "tricor",
+   "dodge, search for detours"
+  ]
+ },
+ {
+  "kin": [
+   "quick",
+   "vital",
+   "squid"
+  ],
+  "decoy": "quickly",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*gʷeyh₃-",
+   "to live"
+  ],
+  "iroot": [
+   "ang",
+   "cwiculīċe",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "miner",
+   "ego",
+   "superego"
+  ],
+  "decoy": "mineral",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*éǵh₂",
+   "I (first-person pronoun)"
+  ],
+  "iroot": [
+   "la-med",
+   "minerale",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "atlas",
+   "tellurium",
+   "lateral"
+  ],
+  "decoy": "later",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*telh₂-",
+   "to bear, to undergo, to endure"
+  ],
+  "iroot": [
+   "ang",
+   "lator",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "deluge",
+   "launder",
+   "ablution"
+  ],
+  "decoy": "under",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*léwh₃-e-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(H)n̥dʰí",
+   "under, below"
+  ]
+ },
+ {
+  "kin": [
+   "yet",
+   "founder",
+   "font"
+  ],
+  "decoy": "under",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*ǵʰewd-",
+   "to pour"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(H)n̥dʰí",
+   "under, below"
+  ]
+ },
+ {
+  "kin": [
+   "teacher",
+   "token",
+   "digital"
+  ],
+  "decoy": "digit",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*deyḱ-",
+   "to point out, to show"
+  ],
+  "iroot": [
+   "enm",
+   "digit",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "some",
+   "single",
+   "sincere"
+  ],
+  "decoy": "since",
+  "score": 8.2,
+  "root": [
+   "ine-pro",
+   "*sem-",
+   "one, whole"
+  ],
+  "iroot": [
+   "ang",
+   "sīþþan",
+   "afterwards, since"
+  ]
+ },
+ {
+  "kin": [
+   "blood",
+   "bowl",
+   "inflation"
+  ],
+  "decoy": "bow",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*bʰel-",
+   "to sound"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰewgʰ-",
+   "to bend"
+  ]
+ },
+ {
+  "kin": [
+   "fall",
+   "pitfall",
+   "offal"
+  ],
+  "decoy": "all",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*h₃elh₁-",
+   "to fall, to collapse"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂el-",
+   "to grow, nourish"
+  ]
+ },
+ {
+  "kin": [
+   "seek",
+   "sake",
+   "namesake"
+  ],
+  "decoy": "see",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*seh₂g-",
+   "to trace, follow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sekʷ-",
+   "to follow"
+  ]
+ },
+ {
+  "kin": [
+   "know",
+   "can",
+   "narrator"
+  ],
+  "decoy": "now",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*ǵneh₃-",
+   "to recognise"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*nū",
+   "now"
+  ]
+ },
+ {
+  "kin": [
+   "bath",
+   "sunbathe",
+   "badly"
+  ],
+  "decoy": "bat",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*bʰeh₁-",
+   "to foment"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰedʰh₂-",
+   "to dig, burrow"
+  ]
+ },
+ {
+  "kin": [
+   "low",
+   "twilight",
+   "lynx"
+  ],
+  "decoy": "slow",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*lewk-",
+   "bright"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*slaiwaz",
+   "blunt"
+  ]
+ },
+ {
+  "kin": [
+   "bend",
+   "bonnet",
+   "binder"
+  ],
+  "decoy": "end",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*bʰendʰ-",
+   "to bind"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂entíos",
+   "front"
+  ]
+ },
+ {
+  "kin": [
+   "wall",
+   "wow",
+   "vulva"
+  ],
+  "decoy": "all",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*welH-",
+   "to roll, to undulate"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂el-",
+   "to grow, nourish"
+  ]
+ },
+ {
+  "kin": [
+   "hoe",
+   "hedgehog",
+   "haystack"
+  ],
+  "decoy": "shoe",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*kowh₂-e-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*skek-",
+   "to jump"
+  ]
+ },
+ {
+  "kin": [
+   "for",
+   "first",
+   "therefore"
+  ],
+  "decoy": "fork",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*preh₂-",
+   "before, in front"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*furkō",
+   "fork"
+  ]
+ },
+ {
+  "kin": [
+   "pus",
+   "foul",
+   "filthy"
+  ],
+  "decoy": "push",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*puH-",
+   "rotten, foul"
+  ],
+  "iroot": [
+   "la",
+   "pulsāre",
+   "to beat, strike"
+  ]
+ },
+ {
+  "kin": [
+   "intellect",
+   "ink",
+   "energy"
+  ],
+  "decoy": "link",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*h₁én",
+   "in"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kleng-",
+   "to bend, turn, wind, twist"
+  ]
+ },
+ {
+  "kin": [
+   "mask",
+   "masquerade",
+   "mascot"
+  ],
+  "decoy": "ask",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*mosgʷ-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂eys-",
+   "to wish"
+  ]
+ },
+ {
+  "kin": [
+   "fee",
+   "pecuniary",
+   "feudal"
+  ],
+  "decoy": "feel",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*péḱu",
+   "livestock"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*fōlijan",
+   "to feel"
+  ]
+ },
+ {
+  "kin": [
+   "hip",
+   "incumbent",
+   "incubus"
+  ],
+  "decoy": "ship",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*ḱewb-",
+   "thorn, briar"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*skey-",
+   "to split, to dissect"
+  ]
+ },
+ {
+  "kin": [
+   "they",
+   "automobile",
+   "soon"
+  ],
+  "decoy": "hey",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*só",
+   "this"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ís",
+   "this, he (used as the 3rd person pronoun)"
+  ]
+ },
+ {
+  "kin": [
+   "how",
+   "which",
+   "somewhere"
+  ],
+  "decoy": "show",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*kʷís",
+   "who, what (interrogative)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kewh₁-",
+   "to perceive"
+  ]
+ },
+ {
+  "kin": [
+   "sin",
+   "soothsayer",
+   "honest"
+  ],
+  "decoy": "sing",
+  "score": 8.15,
+  "root": [
+   "ine-pro",
+   "*h₁sónts",
+   "being, existing"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sengʷʰ-",
+   "to recite"
+  ]
+ },
+ {
+  "kin": [
+   "run",
+   "rhenium",
+   "paranoia"
+  ],
+  "decoy": "paranoid",
+  "score": 8.1,
+  "root": [
+   "ine-pro",
+   "*h₃reyH-",
+   "to move, set in motion"
+  ],
+  "iroot": [
+   "en",
+   "paranoid",
+   "A person suffering from paranoia."
+  ]
+ },
+ {
+  "kin": [
+   "painter",
+   "painting",
+   "pigment"
+  ],
+  "decoy": "fainting",
+  "score": 8.1,
+  "root": [
+   "ine-pro",
+   "*pi-né-ḱ-ti ~ *pi-n-ḱ-énti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰeyǵʰ-",
+   "to knead"
+  ]
+ },
+ {
+  "kin": [
+   "gesture",
+   "agony",
+   "react"
+  ],
+  "decoy": "reactor",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*h₂eǵ-",
+   "to drive"
+  ],
+  "iroot": [
+   "en",
+   "reactor",
+   "A person who responds to a suggestion, stimulation or other influence."
+  ]
+ },
+ {
+  "kin": [
+   "question",
+   "request",
+   "inquire"
+  ],
+  "decoy": "quest",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*kʷeh₂-",
+   "to acquire"
+  ],
+  "iroot": [
+   "la",
+   "quaesta",
+   "tribute, tax, inquiry, search"
+  ]
+ },
+ {
+  "kin": [
+   "human",
+   "bridegroom",
+   "homophobia"
+  ],
+  "decoy": "inhuman",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*ǵʰmṓ",
+   "human (cf. Earthling)"
+  ],
+  "iroot": [
+   "la",
+   "inhūmānus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "surgery",
+   "surgical",
+   "garter"
+  ],
+  "decoy": "surge",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*ǵʰes-",
+   "hand"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₃réǵeti",
+   "to be straightening, to be setting upright"
+  ]
+ },
+ {
+  "kin": [
+   "force",
+   "middle",
+   "fortify"
+  ],
+  "decoy": "enforce",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*bʰerǵʰ-",
+   "to rise up, ascend"
+  ],
+  "iroot": [
+   "la-lat",
+   "infortiāre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "diphthong",
+   "diaeresis",
+   "digraph"
+  ],
+  "decoy": "graph",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*dwís",
+   "twice, doubly"
+  ],
+  "iroot": [
+   "en",
+   "graphic formula",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "column",
+   "colonel",
+   "culminate"
+  ],
+  "decoy": "colon",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*kelH-",
+   "to rise"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kel-",
+   "to bend, crook"
+  ]
+ },
+ {
+  "kin": [
+   "opera",
+   "opulent",
+   "oeuvre"
+  ],
+  "decoy": "operate",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*h₃ep-",
+   "to work, toil, make"
+  ],
+  "iroot": [
+   "la",
+   "operātus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "blanket",
+   "whittle",
+   "whitish"
+  ],
+  "decoy": "blank",
+  "score": 8.05,
+  "root": [
+   "ine-pro",
+   "*ḱwéyt-ōr",
+   ""
+  ],
+  "iroot": [
+   "enm",
+   "blank",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "die",
+   "dowry",
+   "update"
+  ],
+  "decoy": "diet",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*deh₃-",
+   "to give"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dyew-",
+   "to be bright, to shine"
+  ]
+ },
+ {
+  "kin": [
+   "napkin",
+   "nape",
+   "hamper"
+  ],
+  "decoy": "ape",
+  "score": 8.0,
+  "root": [
+   "gem-pro",
+   "*hnappaz",
+   "bowl"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂ép-h₃ō ~ *h₂p-h₃nés",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "lip",
+   "laptop",
+   "label"
+  ],
+  "decoy": "slip",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*leb-",
+   "to hang down loosely"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*sleyb-",
+   "slimy"
+  ]
+ },
+ {
+  "kin": [
+   "ship",
+   "spaceship",
+   "equipment"
+  ],
+  "decoy": "hip",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*skey-",
+   "to split, to dissect"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱewb-",
+   "thorn, briar"
+  ]
+ },
+ {
+  "kin": [
+   "path",
+   "find",
+   "footpath"
+  ],
+  "decoy": "fin",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*pent-",
+   "to pass"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)pīn-",
+   "backbone, dorsal fin"
+  ]
+ },
+ {
+  "kin": [
+   "shoe",
+   "horseshoe",
+   "handshake"
+  ],
+  "decoy": "hoe",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*skek-",
+   "to jump"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kowh₂-e-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "neuter",
+   "deny",
+   "undeniable"
+  ],
+  "decoy": "den",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*né",
+   "not"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*dani",
+   "flat area, floor"
+  ]
+ },
+ {
+  "kin": [
+   "fire",
+   "veer",
+   "campfire"
+  ],
+  "decoy": "fir",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*péh₂wr̥",
+   "fire"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*pŕ̥kʷeh₂",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "goal",
+   "yawn",
+   "gape"
+  ],
+  "decoy": "ape",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*ǵʰeh₂-",
+   "to yawn, gape"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂ép-h₃ō ~ *h₂p-h₃nés",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "damn",
+   "damage",
+   "goddamn"
+  ],
+  "decoy": "dam",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*dh₂p-nó-m",
+   ""
+  ],
+  "iroot": [
+   "gem-pro",
+   "*dammaz",
+   "dam"
+  ]
+ },
+ {
+  "kin": [
+   "inclusion",
+   "conclave",
+   "cataract"
+  ],
+  "decoy": "conclusion",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*kleh₂w-",
+   "a hook, crook, peg"
+  ],
+  "iroot": [
+   "en",
+   "conclusion",
+   "The end, finish, close or last part of something."
+  ]
+ },
+ {
+  "kin": [
+   "bill",
+   "buffer",
+   "spoonbill"
+  ],
+  "decoy": "ill",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*bʰeyH-",
+   "to strike"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁elḱ-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "ask",
+   "estimate",
+   "esteem"
+  ],
+  "decoy": "mask",
+  "score": 8.0,
+  "root": [
+   "ine-pro",
+   "*h₂eys-",
+   "to wish"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mosgʷ-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "trample",
+   "dromedary",
+   "dormant"
+  ],
+  "decoy": "ample",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*drem-",
+   "to run"
+  ],
+  "iroot": [
+   "la",
+   "amplus",
+   "large"
+  ]
+ },
+ {
+  "kin": [
+   "truth",
+   "tree",
+   "tarantula"
+  ],
+  "decoy": "untruth",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*dóru",
+   "tree"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*untriuwiþu",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "quiet",
+   "while",
+   "acquit"
+  ],
+  "decoy": "quieten",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*kʷyeh₁-",
+   "to rest"
+  ],
+  "iroot": [
+   "en",
+   "quieten",
+   "To make quiet."
+  ]
+ },
+ {
+  "kin": [
+   "warrior",
+   "worst",
+   "warmonger"
+  ],
+  "decoy": "worsted",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*wers-",
+   "to wipe"
+  ],
+  "iroot": [
+   "enm",
+   "worstede",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "tooth",
+   "annoy",
+   "zinc"
+  ],
+  "decoy": "annoyed",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*h₃ed-",
+   "to smell"
+  ],
+  "iroot": [
+   "en",
+   "annoyed",
+   "Troubled, irritated by something unwanted or unliked (an annoyance)"
+  ]
+ },
+ {
+  "kin": [
+   "grade",
+   "degree",
+   "gradual"
+  ],
+  "decoy": "degrade",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*gʰradʰ-",
+   ""
+  ],
+  "iroot": [
+   "frm",
+   "dégrader",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "murderer",
+   "marsh",
+   "murderous"
+  ],
+  "decoy": "marshal",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*mer-",
+   "to die"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*márkos",
+   "horse (Equus ferus caballus)"
+  ]
+ },
+ {
+  "kin": [
+   "album",
+   "auburn",
+   "aubade"
+  ],
+  "decoy": "burn",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*albʰós",
+   "white"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰrenw-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "online",
+   "among",
+   "mongrel"
+  ],
+  "decoy": "line",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*h₂en-",
+   "on, onto"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*līno-",
+   "flax"
+  ]
+ },
+ {
+  "kin": [
+   "sweater",
+   "swot",
+   "sweatpants"
+  ],
+  "decoy": "eater",
+  "score": 7.9,
+  "root": [
+   "ine-pro",
+   "*sweyd-",
+   "sweat"
+  ],
+  "iroot": [
+   "ang",
+   "etere",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "mark",
+   "trademark",
+   "remarkable"
+  ],
+  "decoy": "ark",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*mórǵs",
+   "boundary, border"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂erk-eh₂",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "transitive",
+   "transpire",
+   "transcend"
+  ],
+  "decoy": "transition",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*tr̥h₂n̥t-s",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "transitio",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "code",
+   "queue",
+   "coward"
+  ],
+  "decoy": "cod",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*kéwdʰ-e-ti",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gewt-",
+   "pouch, sack"
+  ]
+ },
+ {
+  "kin": [
+   "five",
+   "quintet",
+   "pimp"
+  ],
+  "decoy": "imp",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*pénkʷe",
+   "five"
+  ],
+  "iroot": [
+   "grc",
+   "ἔμφυτος",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "atom",
+   "epitome",
+   "temperance"
+  ],
+  "decoy": "tom",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*temh₁-",
+   "to cut"
+  ],
+  "iroot": [
+   "en",
+   "tom",
+   "The male of the domesticated cat, especially if not neutered."
+  ]
+ },
+ {
+  "kin": [
+   "tomb",
+   "tumor",
+   "tumulus"
+  ],
+  "decoy": "tom",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*tewh₂-",
+   "to swell, grow fat"
+  ],
+  "iroot": [
+   "en",
+   "tom",
+   "The male of the domesticated cat, especially if not neutered."
+  ]
+ },
+ {
+  "kin": [
+   "cum",
+   "consistent",
+   "concierge"
+  ],
+  "decoy": "scum",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*ḱóm",
+   "beside, near, by, with"
+  ],
+  "iroot": [
+   "enm",
+   "scum",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "ravine",
+   "ravenous",
+   "rapt"
+  ],
+  "decoy": "apt",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*h₁rep-",
+   "to snatch"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂p-tó-s",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "drug",
+   "drawer",
+   "drawbridge"
+  ],
+  "decoy": "rug",
+  "score": 7.85,
+  "root": [
+   "ine-pro",
+   "*dʰrógʰ-e-ti",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "rug",
+   "A partial covering for a floor."
+  ]
+ },
+ {
+  "kin": [
+   "haughty",
+   "hawser",
+   "altimeter"
+  ],
+  "decoy": "naughty",
+  "score": 7.8,
+  "root": [
+   "ine-pro",
+   "*h₂el-tó-s",
+   ""
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*naiw",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "turd",
+   "tearful",
+   "retirement"
+  ],
+  "decoy": "fearful",
+  "score": 7.8,
+  "root": [
+   "ine-pro",
+   "*der-",
+   "to split, to separate"
+  ],
+  "iroot": [
+   "hu",
+   "kocsi",
+   "cart"
+  ]
+ },
+ {
+  "kin": [
+   "between",
+   "clipping",
+   "clipper"
+  ],
+  "decoy": "slipper",
+  "score": 7.8,
+  "root": [
+   "ine-pro",
+   "*glemb-",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)kelH-",
+   "to cut"
+  ]
+ },
+ {
+  "kin": [
+   "niece",
+   "nephew",
+   "nibling"
+  ],
+  "decoy": "sibling",
+  "score": 7.8,
+  "root": [
+   "ine-pro",
+   "*népōts",
+   "grandson"
+  ],
+  "iroot": [
+   "ang",
+   "sibling",
+   "relative, a relation, kinsman"
+  ]
+ },
+ {
+  "kin": [
+   "dovecote",
+   "comely",
+   "chough"
+  ],
+  "decoy": "come",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*gewH-",
+   "to call, name"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷémt",
+   "to step, to take a step"
+  ]
+ },
+ {
+  "kin": [
+   "yell",
+   "gale",
+   "gloat"
+  ],
+  "decoy": "yellow",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*gʰel-",
+   "to call"
+  ],
+  "iroot": [
+   "ang",
+   "ġeolwe",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "kennel",
+   "hound",
+   "canine"
+  ],
+  "decoy": "nine",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*ḱwṓ",
+   "dog"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁néwn̥",
+   "nine"
+  ]
+ },
+ {
+  "kin": [
+   "save",
+   "safety",
+   "solemn"
+  ],
+  "decoy": "sole",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*solh₂-",
+   "whole"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*swé",
+   "self (reflexive pronoun)"
+  ]
+ },
+ {
+  "kin": [
+   "raven",
+   "cereal",
+   "crescent"
+  ],
+  "decoy": "real",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*ḱer-",
+   "to grow, to make grow, to nourish"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*reh₁ís",
+   "wealth, goods"
+  ]
+ },
+ {
+  "kin": [
+   "friend",
+   "free",
+   "nonfree"
+  ],
+  "decoy": "freeze",
+  "score": 7.75,
+  "root": [
+   "ine-pro",
+   "*preyH-",
+   "to please"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*prews-",
+   "to freeze"
+  ]
+ },
+ {
+  "kin": [
+   "doe",
+   "fetus",
+   "fawn"
+  ],
+  "decoy": "doer",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*dʰeh₁(y)-",
+   "to suckle, nurse"
+  ],
+  "iroot": [
+   "ang",
+   "dōere",
+   "a doer"
+  ]
+ },
+ {
+  "kin": [
+   "dog",
+   "dusk",
+   "dizzy"
+  ],
+  "decoy": "doge",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*dʰwes-",
+   "to breathe, inhale, exhale"
+  ],
+  "iroot": [
+   "la",
+   "ducem",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "tail",
+   "pigtail",
+   "dovetail"
+  ],
+  "decoy": "ail",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*doḱ-",
+   "hair of the tail"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂egʰ-l-u-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "value",
+   "wool",
+   "wild"
+  ],
+  "decoy": "woo",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*h₂welh₁-",
+   "to rule"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wonk-",
+   "crooked, bent"
+  ]
+ },
+ {
+  "kin": [
+   "obituary",
+   "initiative",
+   "transit"
+  ],
+  "decoy": "initiation",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*h₁ey-",
+   "to go"
+  ],
+  "iroot": [
+   "la",
+   "initiātiō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "wave",
+   "spiderweb",
+   "woof"
+  ],
+  "decoy": "woo",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*webʰ-",
+   "to weave, braid"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wonk-",
+   "crooked, bent"
+  ]
+ },
+ {
+  "kin": [
+   "waste",
+   "odd",
+   "wisent"
+  ],
+  "decoy": "odds",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*wes-",
+   "to dress, clothe"
+  ],
+  "iroot": [
+   "en",
+   "odds",
+   "The ratio of the probability of an event happening to that of it not happening."
+  ]
+ },
+ {
+  "kin": [
+   "sickle",
+   "scythe",
+   "saw"
+  ],
+  "decoy": "sawm",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*sek-",
+   "to cut, cut off, sever"
+  ],
+  "iroot": [
+   "syc",
+   "ܨܘܡܐ",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "red",
+   "rowan",
+   "rubric"
+  ],
+  "decoy": "redo",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*h₁rewdʰ-",
+   "red"
+  ],
+  "iroot": [
+   "en",
+   "redo",
+   "A repeated action"
+  ]
+ },
+ {
+  "kin": [
+   "rod",
+   "ramrod",
+   "goldenrod"
+  ],
+  "decoy": "prod",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*rewdʰ-",
+   "to clear land"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰros-dʰ-o-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "rhetoric",
+   "legend",
+   "collection"
+  ],
+  "decoy": "collective",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*leǵ-",
+   "to gather, collect, with derivatives meaning to speak by carefully selecting one's words."
+  ],
+  "iroot": [
+   "la",
+   "collēctus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "welt",
+   "vole",
+   "lit"
+  ],
+  "decoy": "slit",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*wel-",
+   "to see, perceive"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)leyd-",
+   "to tear, rend (cut apart), split apart"
+  ]
+ },
+ {
+  "kin": [
+   "moon",
+   "month",
+   "honeymoon"
+  ],
+  "decoy": "moo",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*mḗh₁n̥s",
+   "moon"
+  ],
+  "iroot": [
+   "en",
+   "moo",
+   "The characteristic lowing sound made by cattle."
+  ]
+ },
+ {
+  "kin": [
+   "voter",
+   "vow",
+   "voting"
+  ],
+  "decoy": "avow",
+  "score": 7.7,
+  "root": [
+   "ine-pro",
+   "*h₁wegʷʰ-",
+   "to promise, to vow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷerH-",
+   "to express approval"
+  ]
+ },
+ {
+  "kin": [
+   "pottery",
+   "teapot",
+   "putty"
+  ],
+  "decoy": "lottery",
+  "score": 7.65,
+  "root": [
+   "gem-pro",
+   "*puttaz",
+   "pot, jar, tub"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*hlutą",
+   "lot, share"
+  ]
+ },
+ {
+  "kin": [
+   "doctrine",
+   "decent",
+   "indecency"
+  ],
+  "decoy": "cent",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*deḱ-",
+   "to take"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱm̥tóm",
+   "hundred"
+  ]
+ },
+ {
+  "kin": [
+   "worm",
+   "dragon",
+   "earthworm"
+  ],
+  "decoy": "drag",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*wr̥mis",
+   "worm"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰrógʰ-e-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "wolf",
+   "werewolf",
+   "lupine"
+  ],
+  "decoy": "pine",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*wĺ̥kʷos",
+   "wolf"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*kʷey-",
+   "to pay"
+  ]
+ },
+ {
+  "kin": [
+   "stucco",
+   "stoker",
+   "shtick"
+  ],
+  "decoy": "tick",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*(s)tewg-",
+   "to push, to hit"
+  ],
+  "iroot": [
+   "la",
+   "theca",
+   "cover"
+  ]
+ },
+ {
+  "kin": [
+   "needle",
+   "nervous",
+   "nerve"
+  ],
+  "decoy": "need",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*(s)neh₁-",
+   "to spin (thread), to sew"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*neh₂w-",
+   "to die, perish"
+  ]
+ },
+ {
+  "kin": [
+   "kestrel",
+   "crouch",
+   "crotchet"
+  ],
+  "decoy": "ouch",
+  "score": 7.6,
+  "root": [
+   "ine-pro",
+   "*gerg-",
+   "to shout"
+  ],
+  "iroot": [
+   "pdc",
+   "outch",
+   "cry of pain"
+  ]
+ },
+ {
+  "kin": [
+   "mustard",
+   "moss",
+   "quagmire"
+  ],
+  "decoy": "bustard",
+  "score": 7.5,
+  "root": [
+   "ine-pro",
+   "*mews-",
+   "moss"
+  ],
+  "iroot": [
+   "enm",
+   "bustarde",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "smash",
+   "mixture",
+   "meddle"
+  ],
+  "decoy": "fixture",
+  "score": 7.5,
+  "root": [
+   "ine-pro",
+   "*meyḱ-",
+   "to mix"
+  ],
+  "iroot": [
+   "en",
+   "fixture",
+   "Something that is fixed in place, especially a permanent appliance or other item of…"
+  ]
+ },
+ {
+  "kin": [
+   "timber",
+   "domestic",
+   "domain"
+  ],
+  "decoy": "main",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*dem-",
+   "to build (up)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*megʰ-",
+   "to be able"
+  ]
+ },
+ {
+  "kin": [
+   "deep",
+   "stew",
+   "dummy"
+  ],
+  "decoy": "deepen",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*dʰewbʰ-",
+   "to sink in"
+  ],
+  "iroot": [
+   "en",
+   "deepen",
+   "To make deep or deeper"
+  ]
+ },
+ {
+  "kin": [
+   "head",
+   "forehead",
+   "spearhead"
+  ],
+  "decoy": "behead",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*káput",
+   "head"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*bihaubudōn",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "utmost",
+   "output",
+   "outlook"
+  ],
+  "decoy": "most",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*úd",
+   "upwards, away, out, outward"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*méh₂-yōs ~ *méh₂-is-",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "meal",
+   "treadmill",
+   "mild"
+  ],
+  "decoy": "mildew",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*melh₂-",
+   "to grind, to crush"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰewh₂-",
+   "smoke"
+  ]
+ },
+ {
+  "kin": [
+   "suicide",
+   "sole",
+   "sullen"
+  ],
+  "decoy": "solemn",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*swé",
+   "self (reflexive pronoun)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*solh₂-",
+   "whole"
+  ]
+ },
+ {
+  "kin": [
+   "list",
+   "umlaut",
+   "loudmouth"
+  ],
+  "decoy": "enlist",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*ḱlew-",
+   "to hear"
+  ],
+  "iroot": [
+   "en",
+   "enlist",
+   "One who is enlisted, usually in a military service."
+  ]
+ },
+ {
+  "kin": [
+   "wattle",
+   "guile",
+   "wily"
+  ],
+  "decoy": "watt",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*wey-",
+   "turn"
+  ],
+  "iroot": [
+   "en",
+   "watt",
+   "In the International System of Units, the derived unit of power"
+  ]
+ },
+ {
+  "kin": [
+   "object",
+   "evening",
+   "oppose"
+  ],
+  "decoy": "pose",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*h₁épi",
+   "on, at, near"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*tḱi-né-ti ~ *tḱi-n-énti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "pomace",
+   "parsimony",
+   "aphorism"
+  ],
+  "decoy": "mace",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*h₂ep",
+   ""
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*mattjō",
+   "cutting tool, mattock, chisel, etc."
+  ]
+ },
+ {
+  "kin": [
+   "hook",
+   "hockey",
+   "hollyhock"
+  ],
+  "decoy": "hookah",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*kog-",
+   ""
+  ],
+  "iroot": [
+   "ar",
+   "ح ق ق",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "step",
+   "staff",
+   "stapler"
+  ],
+  "decoy": "steppe",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*stebʰ-",
+   "to stand still"
+  ],
+  "iroot": [
+   "uk",
+   "степ",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "jelly",
+   "jealousy",
+   "zeal"
+  ],
+  "decoy": "zealot",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*yeh₂-",
+   "to go"
+  ],
+  "iroot": [
+   "grc",
+   "ζηλωτής",
+   "emulator, zealous admirer, follower"
+  ]
+ },
+ {
+  "kin": [
+   "journey",
+   "divine",
+   "diet"
+  ],
+  "decoy": "vine",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*dyew-",
+   "to be bright, to shine"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wóyh₁nom",
+   "vine, wine"
+  ]
+ },
+ {
+  "kin": [
+   "user",
+   "useful",
+   "peruse"
+  ],
+  "decoy": "ruse",
+  "score": 7.45,
+  "root": [
+   "itc-pro",
+   "*oissos",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "recūsāre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "load",
+   "payload",
+   "lodestar"
+  ],
+  "decoy": "upload",
+  "score": 7.45,
+  "root": [
+   "ine-pro",
+   "*leyt-",
+   "to go, depart, die"
+  ],
+  "iroot": [
+   "en",
+   "upload",
+   "Such a file transfer."
+  ]
+ },
+ {
+  "kin": [
+   "miss",
+   "faith",
+   "messenger"
+  ],
+  "decoy": "passenger",
+  "score": 7.4,
+  "root": [
+   "ine-pro",
+   "*meyth₂-",
+   "to change"
+  ],
+  "iroot": [
+   "fro",
+   "passagier",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "remember",
+   "memory",
+   "mourning"
+  ],
+  "decoy": "morning",
+  "score": 7.35,
+  "root": [
+   "ine-pro",
+   "*(s)mer-",
+   "to fall into thinking, remember, care for"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*merkʷ-",
+   "to flicker, twinkle, darken"
+  ]
+ },
+ {
+  "kin": [
+   "language",
+   "tongue",
+   "linguistic"
+  ],
+  "decoy": "tong",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*dn̥ǵʰwéh₂s",
+   "tongue"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*denḱ-",
+   "to bite"
+  ]
+ },
+ {
+  "kin": [
+   "choose",
+   "disgusting",
+   "cost"
+  ],
+  "decoy": "costly",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*ǵews-",
+   "to taste, try"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂éh₂usom",
+   "gold"
+  ]
+ },
+ {
+  "kin": [
+   "line",
+   "pipeline",
+   "outline"
+  ],
+  "decoy": "feline",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*līno-",
+   "flax"
+  ],
+  "iroot": [
+   "la",
+   "fēlēs",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "turkey",
+   "cock",
+   "polytheism"
+  ],
+  "decoy": "cocked",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*gew-",
+   "to bend, curve"
+  ],
+  "iroot": [
+   "en",
+   "cocked",
+   "Drunk."
+  ]
+ },
+ {
+  "kin": [
+   "drop",
+   "raindrop",
+   "eavesdrop"
+  ],
+  "decoy": "dropsy",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*dʰrebʰ-",
+   "to grind"
+  ],
+  "iroot": [
+   "grc",
+   "ὕδωρ",
+   "water"
+  ]
+ },
+ {
+  "kin": [
+   "mole",
+   "melodrama",
+   "dulcimer"
+  ],
+  "decoy": "molest",
+  "score": 7.3,
+  "root": [
+   "ine-pro",
+   "*mel-",
+   "to worry, be late"
+  ],
+  "iroot": [
+   "la",
+   "mōles",
+   "mass, heap, rock"
+  ]
+ },
+ {
+  "kin": [
+   "gladiator",
+   "glaive",
+   "calamitous"
+  ],
+  "decoy": "radiator",
+  "score": 7.25,
+  "root": [
+   "ine-pro",
+   "*kelh₂-",
+   "to beat"
+  ],
+  "iroot": [
+   "la",
+   "radiātus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "criticize",
+   "crisis",
+   "criterion"
+  ],
+  "decoy": "criticism",
+  "score": 7.25,
+  "root": [
+   "ine-pro",
+   "*kri-n-yé-ti",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "criticism",
+   "The act of criticising"
+  ]
+ },
+ {
+  "kin": [
+   "trunk",
+   "throng",
+   "truncheon"
+  ],
+  "decoy": "throne",
+  "score": 7.2,
+  "root": [
+   "ine-pro",
+   "*trenkʷ-",
+   "to push, to press"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰer-",
+   "to support"
+  ]
+ },
+ {
+  "kin": [
+   "ticket",
+   "stock",
+   "style"
+  ],
+  "decoy": "thicket",
+  "score": 7.2,
+  "root": [
+   "ine-pro",
+   "*(s)teyg-",
+   "to be sharp"
+  ],
+  "iroot": [
+   "ang",
+   "þiccet",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "bury",
+   "borrow",
+   "burial"
+  ],
+  "decoy": "sorrow",
+  "score": 7.2,
+  "root": [
+   "ine-pro",
+   "*bʰergʰ-",
+   "to safeguard, to protect"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*swergʰ-",
+   "to be ill"
+  ]
+ },
+ {
+  "kin": [
+   "sister",
+   "cousin",
+   "sororal"
+  ],
+  "decoy": "mister",
+  "score": 7.2,
+  "root": [
+   "ine-pro",
+   "*swésōr",
+   "sister"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mus-yé-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "secretary",
+   "riddle",
+   "rinse"
+  ],
+  "decoy": "middle",
+  "score": 7.2,
+  "root": [
+   "ine-pro",
+   "*krey-",
+   "to sift, separate, divide"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰerǵʰ-",
+   "to rise up, ascend"
+  ]
+ },
+ {
+  "kin": [
+   "orphan",
+   "robot",
+   "orbit"
+  ],
+  "decoy": "bit",
+  "score": 7.15,
+  "root": [
+   "ine-pro",
+   "*h₃erbʰ-",
+   "to change allegiance, status, ownership"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰeyd-",
+   "to split"
+  ]
+ },
+ {
+  "kin": [
+   "textbook",
+   "beech",
+   "phrasebook"
+  ],
+  "decoy": "bee",
+  "score": 7.15,
+  "root": [
+   "ine-pro",
+   "*bʰeh₂ǵos",
+   "oak"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰey-",
+   "bee"
+  ]
+ },
+ {
+  "kin": [
+   "cat",
+   "tipcat",
+   "bobcat"
+  ],
+  "decoy": "catch",
+  "score": 7.15,
+  "root": [
+   "gem-pro",
+   "*kattuz",
+   "cat"
+  ],
+  "iroot": [
+   "la",
+   "captō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "smart",
+   "remorse",
+   "morsel"
+  ],
+  "decoy": "art",
+  "score": 7.15,
+  "root": [
+   "ine-pro",
+   "*(s)merd-",
+   "to bite, to sting"
+  ],
+  "iroot": [
+   "la",
+   "artem",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "may",
+   "might",
+   "mainstream"
+  ],
+  "decoy": "maybe",
+  "score": 7.15,
+  "root": [
+   "ine-pro",
+   "*megʰ-",
+   "to be able"
+  ],
+  "iroot": [
+   "en",
+   "maybe",
+   "Something that is possibly true."
+  ]
+ },
+ {
+  "kin": [
+   "painful",
+   "penny",
+   "penniless"
+  ],
+  "decoy": "pen",
+  "score": 7.15,
+  "root": [
+   "gem-pro",
+   "*panningaz",
+   "a coin, penny"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*peth₂-",
+   "to spread out"
+  ]
+ },
+ {
+  "kin": [
+   "grammar",
+   "crab",
+   "carve"
+  ],
+  "decoy": "car",
+  "score": 7.15,
+  "root": [
+   "ine-pro",
+   "*gerbʰ-",
+   "to carve"
+  ],
+  "iroot": [
+   "xno",
+   "carre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "apology",
+   "apologize",
+   "apocalypse"
+  ],
+  "decoy": "apologist",
+  "score": 7.1,
+  "root": [
+   "ine-pro",
+   "*dʰyeh₂-",
+   "to notice"
+  ],
+  "iroot": [
+   "en",
+   "apologist",
+   "One who speaks or writes in defense of a faith, a cause, or an institution."
+  ]
+ },
+ {
+  "kin": [
+   "acronym",
+   "acrobat",
+   "acromegaly"
+  ],
+  "decoy": "acrobatics",
+  "score": 7.1,
+  "root": [
+   "ine-pro",
+   "*pes-",
+   "penis"
+  ],
+  "iroot": [
+   "en",
+   "acrobatics",
+   "The art of performing acrobatic gymnastic feats."
+  ]
+ },
+ {
+  "kin": [
+   "integrity",
+   "integral",
+   "integer"
+  ],
+  "decoy": "integrate",
+  "score": 7.1,
+  "root": [
+   "ine-pro",
+   "*n̥-th₂g-ró-s",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "integrātus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "whirlwind",
+   "wander",
+   "windpipe"
+  ],
+  "decoy": "gander",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*wendʰ-",
+   "to wind, to turn"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ǵʰh₂éns",
+   "goose"
+  ]
+ },
+ {
+  "kin": [
+   "body",
+   "forbid",
+   "somebody"
+  ],
+  "decoy": "morbid",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*bʰewdʰ-",
+   "to be awake, be aware"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mer-",
+   "to die"
+  ]
+ },
+ {
+  "kin": [
+   "rhythm",
+   "rhyme",
+   "streamer"
+  ],
+  "decoy": "steamer",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*srew-",
+   "to flow, stream"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰewh₂-",
+   "smoke"
+  ]
+ },
+ {
+  "kin": [
+   "coast",
+   "cutlet",
+   "costly"
+  ],
+  "decoy": "outlet",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*h₂éh₂usom",
+   "gold"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leh₁d-",
+   "to be tired"
+  ]
+ },
+ {
+  "kin": [
+   "spider",
+   "spinster",
+   "spindle"
+  ],
+  "decoy": "swindle",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*(s)penh₁-",
+   "to twist"
+  ],
+  "iroot": [
+   "de",
+   "Schwindler",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "porcupine",
+   "furrow",
+   "porpoise"
+  ],
+  "decoy": "burrow",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*perḱ-",
+   "colored"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰerǵʰ-",
+   "to rise up, ascend"
+  ]
+ },
+ {
+  "kin": [
+   "sonnet",
+   "unison",
+   "soundtrack"
+  ],
+  "decoy": "bonnet",
+  "score": 7.05,
+  "root": [
+   "ine-pro",
+   "*swónh₂-os",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰendʰ-",
+   "to bind"
+  ]
+ },
+ {
+  "kin": [
+   "elbow",
+   "buy",
+   "handbag"
+  ],
+  "decoy": "buyer",
+  "score": 7.0,
+  "root": [
+   "ine-pro",
+   "*bʰewgʰ-",
+   "to bend"
+  ],
+  "iroot": [
+   "en",
+   "buyer",
+   "A person who makes one or more purchases."
+  ]
+ },
+ {
+  "kin": [
+   "house",
+   "teahouse",
+   "outhouse"
+  ],
+  "decoy": "use",
+  "score": 7.0,
+  "root": [
+   "ine-pro",
+   "*(s)kuH-s-ó-m",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "ūtī",
+   "to use"
+  ]
+ },
+ {
+  "kin": [
+   "let",
+   "outlet",
+   "delay"
+  ],
+  "decoy": "lay",
+  "score": 7.0,
+  "root": [
+   "ine-pro",
+   "*leh₁d-",
+   "to be tired"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*lókus",
+   "lake, pond"
+  ]
+ },
+ {
+  "kin": [
+   "box",
+   "sandbox",
+   "letterbox"
+  ],
+  "decoy": "letter",
+  "score": 6.95,
+  "root": [
+   "gmw-pro",
+   "*buhsā",
+   "box, casket"
+  ],
+  "iroot": [
+   "la",
+   "littera",
+   "letter of the alphabet\""
+  ]
+ },
+ {
+  "kin": [
+   "cake",
+   "cocaine",
+   "cheesecake"
+  ],
+  "decoy": "cheese",
+  "score": 6.95,
+  "root": [
+   "gem-pro",
+   "*kakǭ",
+   "cake"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*kāsijaz",
+   "cheese"
+  ]
+ },
+ {
+  "kin": [
+   "windowpane",
+   "saucepan",
+   "panel"
+  ],
+  "decoy": "window",
+  "score": 6.95,
+  "root": [
+   "ine-pro",
+   "*peh₂n-",
+   "something woven"
+  ],
+  "iroot": [
+   "non",
+   "vindauga",
+   "window"
+  ]
+ },
+ {
+  "kin": [
+   "fingernail",
+   "thumbnail",
+   "hangnail"
+  ],
+  "decoy": "finger",
+  "score": 6.95,
+  "root": [
+   "ine-pro",
+   "*h₃nṓgʰs",
+   "nail (of the finger or toe)"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*penkʷrós",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "field",
+   "snowflake",
+   "pleasure"
+  ],
+  "decoy": "measure",
+  "score": 6.95,
+  "root": [
+   "ine-pro",
+   "*pleh₂-",
+   "flat"
+  ],
+  "iroot": [
+   "la",
+   "mēnsūra",
+   "a measure"
+  ]
+ },
+ {
+  "kin": [
+   "necktie",
+   "necklace",
+   "turtleneck"
+  ],
+  "decoy": "turtle",
+  "score": 6.95,
+  "root": [
+   "ine-pro",
+   "*neygʷ-",
+   "to wash"
+  ],
+  "iroot": [
+   "la",
+   "turtur",
+   "turtledove"
+  ]
+ },
+ {
+  "kin": [
+   "bluethroat",
+   "blueprint",
+   "bluish"
+  ],
+  "decoy": "throat",
+  "score": 6.95,
+  "root": [
+   "ine-pro",
+   "*bʰléh₁-wo-s ~ *bʰl̥h₁-wó-s",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*trud-",
+   "to swell, become stiff"
+  ]
+ },
+ {
+  "kin": [
+   "funeral",
+   "dock",
+   "burdock"
+  ],
+  "decoy": "funereal",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*dʰew-",
+   "to die, pass away"
+  ],
+  "iroot": [
+   "la",
+   "funereus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "watermelon",
+   "watery",
+   "waterproof"
+  ],
+  "decoy": "eatery",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*wédōr",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "eatery",
+   "A restaurant or café"
+  ]
+ },
+ {
+  "kin": [
+   "root",
+   "radius",
+   "racism"
+  ],
+  "decoy": "radium",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*wréh₂ds",
+   "root"
+  ],
+  "iroot": [
+   "en",
+   "ium",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "number",
+   "numerous",
+   "polynomial"
+  ],
+  "decoy": "lumber",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*nem-",
+   "to distribute"
+  ],
+  "iroot": [
+   "en",
+   "lumber",
+   "Wood sawn into planks or otherwise prepared for sale or use, especially as a building…"
+  ]
+ },
+ {
+  "kin": [
+   "wicked",
+   "weakness",
+   "victory"
+  ],
+  "decoy": "wicker",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*weyk-",
+   "to sift, separate"
+  ],
+  "iroot": [
+   "enm",
+   "wiker",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "medium",
+   "mistletoe",
+   "mezzanine"
+  ],
+  "decoy": "tedium",
+  "score": 6.9,
+  "root": [
+   "ine-pro",
+   "*me",
+   "in the middle of, near, by, around, with"
+  ],
+  "iroot": [
+   "la",
+   "taedēre",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "set",
+   "sunset",
+   "offset"
+  ],
+  "decoy": "beset",
+  "score": 6.85,
+  "root": [
+   "ine-pro",
+   "*sed-",
+   "to sit"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁epi",
+   "by, at"
+  ]
+ },
+ {
+  "kin": [
+   "viper",
+   "peril",
+   "wyvern"
+  ],
+  "decoy": "per",
+  "score": 6.85,
+  "root": [
+   "ine-pro",
+   "*perh₃-",
+   "to provide, produce, beget"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*per",
+   "around, through"
+  ]
+ },
+ {
+  "kin": [
+   "bed",
+   "sickbed",
+   "deathbed"
+  ],
+  "decoy": "embed",
+  "score": 6.85,
+  "root": [
+   "ine-pro",
+   "*bʰodʰ-yó-m",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "embed",
+   "An embedded reporter or journalist, such as a war reporter assigned to and travelling…"
+  ]
+ },
+ {
+  "kin": [
+   "snore",
+   "sneeze",
+   "pneumonia"
+  ],
+  "decoy": "ore",
+  "score": 6.85,
+  "root": [
+   "ine-pro",
+   "*pnew-",
+   "to breathe, gasp"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂éyos",
+   "a metal, copper, bronze"
+  ]
+ },
+ {
+  "kin": [
+   "snout",
+   "snowplow",
+   "snowman"
+  ],
+  "decoy": "out",
+  "score": 6.85,
+  "root": [
+   "gem-pro",
+   "*snūtaz",
+   "snout"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*úd",
+   "upwards, away, out, outward"
+  ]
+ },
+ {
+  "kin": [
+   "clothing",
+   "sackcloth",
+   "floorcloth"
+  ],
+  "decoy": "nothing",
+  "score": 6.8,
+  "root": [
+   "ine-pro",
+   "*glóyH-to-m",
+   ""
+  ],
+  "iroot": [
+   "ang",
+   "nāþing",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "poem",
+   "poetry",
+   "colleague"
+  ],
+  "decoy": "league",
+  "score": 6.8,
+  "root": [
+   "ine-pro",
+   "*kʷoywós",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*liǵ-é-ti",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "leap",
+   "elope",
+   "lapwing"
+  ],
+  "decoy": "slope",
+  "score": 6.75,
+  "root": [
+   "ine-pro",
+   "*klewb-",
+   "to spring"
+  ],
+  "iroot": [
+   "en",
+   "slope",
+   "A surface that either inclines or declines in a regular manner from the perspective…"
+  ]
+ },
+ {
+  "kin": [
+   "chain",
+   "keychain",
+   "catenary"
+  ],
+  "decoy": "chair",
+  "score": 6.75,
+  "root": [
+   "ine-pro",
+   "*kat-",
+   "to braid, twist"
+  ],
+  "iroot": [
+   "la",
+   "fala",
+   "scaffolding, wooden siege tower"
+  ]
+ },
+ {
+  "kin": [
+   "merry",
+   "brief",
+   "mirth"
+  ],
+  "decoy": "birth",
+  "score": 6.75,
+  "root": [
+   "ine-pro",
+   "*mreǵʰ-",
+   "short"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰer-",
+   "to bear, carry"
+  ]
+ },
+ {
+  "kin": [
+   "lie",
+   "lawyer",
+   "ledger"
+  ],
+  "decoy": "belie",
+  "score": 6.7,
+  "root": [
+   "ine-pro",
+   "*legʰ-",
+   "to lie (to be in resting position)"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*biligjaną",
+   "to lie around"
+  ]
+ },
+ {
+  "kin": [
+   "football",
+   "volleyball",
+   "snowball"
+  ],
+  "decoy": "volley",
+  "score": 6.65,
+  "root": [
+   "ine-pro",
+   "*bʰól-ō",
+   ""
+  ],
+  "iroot": [
+   "la-lat",
+   "volatus",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "firewood",
+   "wormwood",
+   "woodlouse"
+  ],
+  "decoy": "firework",
+  "score": 6.65,
+  "root": [
+   "ine-pro",
+   "*weh₂t-",
+   "excited, inspired"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*werǵ-",
+   "to make"
+  ]
+ },
+ {
+  "kin": [
+   "from",
+   "approach",
+   "protrude"
+  ],
+  "decoy": "reproach",
+  "score": 6.65,
+  "root": [
+   "ine-pro",
+   "*pro-",
+   "toward, forward"
+  ],
+  "iroot": [
+   "fro",
+   "reprochier",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "wrath",
+   "wrestler",
+   "restharrow"
+  ],
+  "decoy": "harrow",
+  "score": 6.65,
+  "root": [
+   "ine-pro",
+   "*wreyt-",
+   "to twist"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ker-",
+   "army"
+  ]
+ },
+ {
+  "kin": [
+   "term",
+   "thorough",
+   "throughput"
+  ],
+  "decoy": "borough",
+  "score": 6.65,
+  "root": [
+   "ine-pro",
+   "*terh₂-",
+   "to cross over, pass through, overcome"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰerǵʰ-",
+   "to rise up, ascend"
+  ]
+ },
+ {
+  "kin": [
+   "figure",
+   "faint",
+   "doughnut"
+  ],
+  "decoy": "saint",
+  "score": 6.6,
+  "root": [
+   "ine-pro",
+   "*dʰeyǵʰ-",
+   "to knead"
+  ],
+  "iroot": [
+   "enm",
+   "seint",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "understand",
+   "stem",
+   "state"
+  ],
+  "decoy": "statue",
+  "score": 6.6,
+  "root": [
+   "ine-pro",
+   "*steh₂-",
+   "to stand (up)"
+  ],
+  "iroot": [
+   "la",
+   "statua",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "hobby",
+   "hopscotch",
+   "trollop"
+  ],
+  "decoy": "lobby",
+  "score": 6.6,
+  "root": [
+   "ine-pro",
+   "*kewb-",
+   "to bend"
+  ],
+  "iroot": [
+   "frk",
+   "*laubijā",
+   "shelter"
+  ]
+ },
+ {
+  "kin": [
+   "torture",
+   "tortoise",
+   "torch"
+  ],
+  "decoy": "porch",
+  "score": 6.6,
+  "root": [
+   "ine-pro",
+   "*terkʷ-",
+   "to turn, spin"
+  ],
+  "iroot": [
+   "enm",
+   "porche",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "harsh",
+   "hardware",
+   "hardship"
+  ],
+  "decoy": "marsh",
+  "score": 6.6,
+  "root": [
+   "ine-pro",
+   "*kórt-u-s",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mer-",
+   "to die"
+  ]
+ },
+ {
+  "kin": [
+   "woman",
+   "mailman",
+   "horseman"
+  ],
+  "decoy": "horse",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*mon-",
+   "man, human being"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱr̥sós",
+   "vehicle, literally runner"
+  ]
+ },
+ {
+  "kin": [
+   "bicycle",
+   "motorcycle",
+   "cyclist"
+  ],
+  "decoy": "epicycle",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*kʷékʷlos",
+   "wheel"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₁épi",
+   "on, at, near"
+  ]
+ },
+ {
+  "kin": [
+   "fish",
+   "jellyfish",
+   "starfish"
+  ],
+  "decoy": "garfish",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*péysks",
+   "fish"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gʷʰer-",
+   "to be warm"
+  ]
+ },
+ {
+  "kin": [
+   "squirrel",
+   "shame",
+   "shadow"
+  ],
+  "decoy": "overshadow",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*(s)ḱeh₃-",
+   "darkness, shadow"
+  ],
+  "iroot": [
+   "ang",
+   "ofersċeadwian",
+   "to overshadow"
+  ]
+ },
+ {
+  "kin": [
+   "yolk",
+   "golden",
+   "gullible"
+  ],
+  "decoy": "goldeneye",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*ǵʰelh₃-",
+   "green, yellow"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*h₂eḱ-",
+   "sharp"
+  ]
+ },
+ {
+  "kin": [
+   "gangster",
+   "outgoing",
+   "gangplank"
+  ],
+  "decoy": "songster",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*h₁e-h₁óy-e ~ *h₁e-h₁y-ḗr",
+   ""
+  ],
+  "iroot": [
+   "ang",
+   "sangestre",
+   "a female singer"
+  ]
+ },
+ {
+  "kin": [
+   "smith",
+   "blacksmith",
+   "gunsmith"
+  ],
+  "decoy": "black",
+  "score": 6.5,
+  "root": [
+   "gem-pro",
+   "*smiþaz",
+   "craftsman, smith"
+  ],
+  "iroot": [
+   "yue",
+   "黑面",
+   "to pull a long face, to scowl"
+  ]
+ },
+ {
+  "kin": [
+   "cosmos",
+   "cosmonaut",
+   "cosmology"
+  ],
+  "decoy": "homology",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*ḱens-",
+   "to announce, to proclaim"
+  ],
+  "iroot": [
+   "grc",
+   "ὁμολογία",
+   "agreement, assent"
+  ]
+ },
+ {
+  "kin": [
+   "nectar",
+   "pernicious",
+   "nuisance"
+  ],
+  "decoy": "nectarine",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*neḱ-",
+   "to perish, disappear"
+  ],
+  "iroot": [
+   "en",
+   "nectarine",
+   "A cultivar of the peach with smooth rather than fuzzy skin."
+  ]
+ },
+ {
+  "kin": [
+   "demagogue",
+   "demotic",
+   "demiurge"
+  ],
+  "decoy": "pedagogue",
+  "score": 6.5,
+  "root": [
+   "ine-pro",
+   "*deh₂mos",
+   "people"
+  ],
+  "iroot": [
+   "grc",
+   "παῖς",
+   "child"
+  ]
+ },
+ {
+  "kin": [
+   "grief",
+   "guru",
+   "barometer"
+  ],
+  "decoy": "brief",
+  "score": 6.45,
+  "root": [
+   "ine-pro",
+   "*gʷreh₂-",
+   "heavy"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*mreǵʰ-",
+   "short"
+  ]
+ },
+ {
+  "kin": [
+   "summer",
+   "sombre",
+   "midsummer"
+  ],
+  "decoy": "simmer",
+  "score": 6.45,
+  "root": [
+   "ine-pro",
+   "*semh₂-",
+   "summer (season)"
+  ],
+  "iroot": [
+   "enm",
+   "simperen",
+   "to simmer"
+  ]
+ },
+ {
+  "kin": [
+   "pager",
+   "compact",
+   "pageant"
+  ],
+  "decoy": "wager",
+  "score": 6.45,
+  "root": [
+   "ine-pro",
+   "*peh₂ǵ-",
+   "to attach, fix, fasten"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*wedʰ-",
+   "to lead, conduct"
+  ]
+ },
+ {
+  "kin": [
+   "joy",
+   "joker",
+   "rejoice"
+  ],
+  "decoy": "poker",
+  "score": 6.45,
+  "root": [
+   "ine-pro",
+   "*yók-o-s",
+   ""
+  ],
+  "iroot": [
+   "fr",
+   "poque",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "spoon",
+   "teaspoon",
+   "soupspoon"
+  ],
+  "decoy": "spool",
+  "score": 6.45,
+  "root": [
+   "ine-pro",
+   "*(s)peH-",
+   "chip, shaving, log, length of wood"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)pel-",
+   "to say aloud, recite"
+  ]
+ },
+ {
+  "kin": [
+   "suffice",
+   "submerge",
+   "succinct"
+  ],
+  "decoy": "office",
+  "score": 6.35,
+  "root": [
+   "ine-pro",
+   "*upó",
+   "up"
+  ],
+  "iroot": [
+   "la",
+   "officium",
+   "personal, official, or moral duty"
+  ]
+ },
+ {
+  "kin": [
+   "trident",
+   "smartphone",
+   "saxophone"
+  ],
+  "decoy": "smart",
+  "score": 6.35,
+  "root": [
+   "ine-pro",
+   "*bʰoh₂-néh₂",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*(s)merd-",
+   "to bite, to sting"
+  ]
+ },
+ {
+  "kin": [
+   "skinny",
+   "foreskin",
+   "sheepskin"
+  ],
+  "decoy": "sheep",
+  "score": 6.35,
+  "root": [
+   "ine-pro",
+   "*(s)kenH-",
+   "skin, rind"
+  ],
+  "iroot": [
+   "gem-pro",
+   "*skēpą",
+   "sheep"
+  ]
+ },
+ {
+  "kin": [
+   "poignant",
+   "fist",
+   "pugnacious"
+  ],
+  "decoy": "pregnant",
+  "score": 6.35,
+  "root": [
+   "ine-pro",
+   "*pewǵ-",
+   "to punch, fist-fight"
+  ],
+  "iroot": [
+   "la",
+   "praegnāns",
+   "pregnant"
+  ]
+ },
+ {
+  "kin": [
+   "vineyard",
+   "grapevine",
+   "wineskin"
+  ],
+  "decoy": "grape",
+  "score": 6.35,
+  "root": [
+   "ine-pro",
+   "*wéyh₁ō",
+   "wine"
+  ],
+  "iroot": [
+   "enm",
+   "grape",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "naked",
+   "nude",
+   "negro"
+  ],
+  "decoy": "baked",
+  "score": 6.3,
+  "root": [
+   "ine-pro",
+   "*negʷ-",
+   "bare, naked"
+  ],
+  "iroot": [
+   "en",
+   "baked",
+   "That has been cooked by baking."
+  ]
+ },
+ {
+  "kin": [
+   "lift",
+   "forklift",
+   "shoplift"
+  ],
+  "decoy": "life",
+  "score": 6.3,
+  "root": [
+   "ine-pro",
+   "*lewp-",
+   "to peel, strip"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leyp-",
+   "to stick"
+  ]
+ },
+ {
+  "kin": [
+   "colt",
+   "godchild",
+   "childless"
+  ],
+  "decoy": "cold",
+  "score": 6.3,
+  "root": [
+   "ine-pro",
+   "*gelt-",
+   "something round, pregnant belly, child in the womb"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*gel-",
+   "to be cold, to freeze"
+  ]
+ },
+ {
+  "kin": [
+   "neighbour",
+   "building",
+   "beam"
+  ],
+  "decoy": "bear",
+  "score": 6.3,
+  "root": [
+   "ine-pro",
+   "*bʰuH-",
+   "to be, become, grow, appear"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰerH-",
+   "to pierce"
+  ]
+ },
+ {
+  "kin": [
+   "occupation",
+   "heavy",
+   "captain"
+  ],
+  "decoy": "accusation",
+  "score": 6.2,
+  "root": [
+   "ine-pro",
+   "*kap-",
+   "to seize, to grab"
+  ],
+  "iroot": [
+   "la",
+   "accūsātiō",
+   "accusation, indictment"
+  ]
+ },
+ {
+  "kin": [
+   "stubble",
+   "stiffen",
+   "stipend"
+  ],
+  "decoy": "bubble",
+  "score": 6.2,
+  "root": [
+   "ine-pro",
+   "*steyp-",
+   "to be stiff, erect"
+  ],
+  "iroot": [
+   "en",
+   "bubble",
+   "A spherically contained volume of air or other gas in a liquid, commonly a soapy liquid."
+  ]
+ },
+ {
+  "kin": [
+   "millimetre",
+   "metre",
+   "centimetre"
+  ],
+  "decoy": "kilometre",
+  "score": 6.2,
+  "root": [
+   "ine-pro",
+   "*mh₁-tro-m",
+   ""
+  ],
+  "iroot": [
+   "grc",
+   "χῑ́λιοι",
+   "thousand"
+  ]
+ },
+ {
+  "kin": [
+   "poor",
+   "poverty",
+   "few"
+  ],
+  "decoy": "door",
+  "score": 6.15,
+  "root": [
+   "ine-pro",
+   "*peh₂w-",
+   "few, little"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*dʰwer-",
+   "door"
+  ]
+ },
+ {
+  "kin": [
+   "graveyard",
+   "grab",
+   "groove"
+  ],
+  "decoy": "gray",
+  "score": 6.15,
+  "root": [
+   "ine-pro",
+   "*gʰrebʰ-",
+   "to dig, scratch, bury"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ǵʰreh₁-",
+   "to glow, be visible"
+  ]
+ },
+ {
+  "kin": [
+   "library",
+   "librarian",
+   "liberty"
+  ],
+  "decoy": "puberty",
+  "score": 6.05,
+  "root": [
+   "ine-pro",
+   "*h₁lewdʰ-",
+   "to grow"
+  ],
+  "iroot": [
+   "la",
+   "pūbertās",
+   "the age of maturity, manhood"
+  ]
+ },
+ {
+  "kin": [
+   "opium",
+   "opinion",
+   "opopanax"
+  ],
+  "decoy": "europium",
+  "score": 6.05,
+  "root": [
+   "ine-pro",
+   "*sokʷós",
+   "juice of plants"
+  ],
+  "iroot": [
+   "fr",
+   "Europe",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "conjecture",
+   "trajectory",
+   "gist"
+  ],
+  "decoy": "fist",
+  "score": 6.0,
+  "root": [
+   "ine-pro",
+   "*(H)yeh₁-",
+   "to throw"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*pewǵ-",
+   "to punch, fist-fight"
+  ]
+ },
+ {
+  "kin": [
+   "loan",
+   "derelict",
+   "reliquary"
+  ],
+  "decoy": "load",
+  "score": 6.0,
+  "root": [
+   "ine-pro",
+   "*leykʷ-",
+   "to leave"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*leyt-",
+   "to go, depart, die"
+  ]
+ },
+ {
+  "kin": [
+   "appearance",
+   "disappear",
+   "apparition"
+  ],
+  "decoy": "apposition",
+  "score": 5.9,
+  "root": [
+   "ine-pro",
+   "*peh₂s-",
+   "watch, see"
+  ],
+  "iroot": [
+   "la",
+   "appositiō",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "hangover",
+   "moreover",
+   "magnitude"
+  ],
+  "decoy": "hang",
+  "score": 5.9,
+  "root": [
+   "ine-pro",
+   "*h₂éh₁-per-o-s",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱenk-",
+   "to hang"
+  ]
+ },
+ {
+  "kin": [
+   "type",
+   "teletype",
+   "stereotype"
+  ],
+  "decoy": "typo",
+  "score": 5.85,
+  "root": [
+   "ine-pro",
+   "*(s)tup-yé-ti ~ *(s)tup-yó-nti",
+   ""
+  ],
+  "iroot": [
+   "en",
+   "typographer",
+   "A person skilled in typography, a typesetter."
+  ]
+ },
+ {
+  "kin": [
+   "hundred",
+   "century",
+   "centurion"
+  ],
+  "decoy": "center",
+  "score": 5.75,
+  "root": [
+   "ine-pro",
+   "*ḱm̥tóm",
+   "hundred"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*ḱéntrom",
+   "pointed tool"
+  ]
+ },
+ {
+  "kin": [
+   "perhaps",
+   "happen",
+   "mishap"
+  ],
+  "decoy": "happy",
+  "score": 5.75,
+  "root": [
+   "ine-pro",
+   "*kob-",
+   "good fortune, prophecy"
+  ],
+  "iroot": [
+   "non",
+   "heppinn",
+   "fortunate, happy"
+  ]
+ },
+ {
+  "kin": [
+   "bulldozer",
+   "bulrush",
+   "bullroarer"
+  ],
+  "decoy": "brush",
+  "score": 5.75,
+  "root": [
+   "ine-pro",
+   "*bʰl-ḗn ~ *bʰl̥-n-ós/és",
+   ""
+  ],
+  "iroot": [
+   "ine-pro",
+   "*bʰérs-ti-s ~ *bʰr̥s-tí-s",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "walnut",
+   "nut",
+   "coconut"
+  ],
+  "decoy": "but",
+  "score": 5.7,
+  "root": [
+   "gem-pro",
+   "*hnuts",
+   "nut"
+  ],
+  "iroot": [
+   "gmw-pro",
+   "*ūtan",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "two",
+   "doubt",
+   "dubious"
+  ],
+  "decoy": "double",
+  "score": 5.6,
+  "root": [
+   "ine-pro",
+   "*dwóh₁",
+   "two"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*pel-",
+   "to cover, to wrap"
+  ]
+ },
+ {
+  "kin": [
+   "strategy",
+   "substrate",
+   "extirpate"
+  ],
+  "decoy": "rate",
+  "score": 5.6,
+  "root": [
+   "ine-pro",
+   "*sterh₃-",
+   "to spread, extend, stretch out"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*krad-",
+   "to swing"
+  ]
+ },
+ {
+  "kin": [
+   "popcorn",
+   "unicorn",
+   "corny"
+  ],
+  "decoy": "cornel",
+  "score": 5.45,
+  "root": [
+   "ine-pro",
+   "*ḱr̥(h₂)-nó-s",
+   ""
+  ],
+  "iroot": [
+   "la",
+   "cornus",
+   "the European cornel"
+  ]
+ },
+ {
+  "kin": [
+   "champagne",
+   "campaign",
+   "campus"
+  ],
+  "decoy": "camper",
+  "score": 5.3,
+  "root": [
+   "ine-pro",
+   "*kh₂em-",
+   "to bend, to curve"
+  ],
+  "iroot": [
+   "en",
+   "camper",
+   "A person who camps, especially in a tent etc."
+  ]
+ },
+ {
+  "kin": [
+   "sacred",
+   "sexton",
+   "sacristan"
+  ],
+  "decoy": "sacrum",
+  "score": 5.3,
+  "root": [
+   "ine-pro",
+   "*sh₂k-ró-s",
+   ""
+  ],
+  "iroot": [
+   "grc",
+   "ἱερὸν ὀστέον",
+   ""
+  ]
+ },
+ {
+  "kin": [
+   "virtue",
+   "virtuous",
+   "wergeld"
+  ],
+  "decoy": "virus",
+  "score": 5.0,
+  "root": [
+   "ine-pro",
+   "*wiHrós",
+   "man"
+  ],
+  "iroot": [
+   "ine-pro",
+   "*weys-",
+   "to raise, increase"
+  ]
+ }
+]

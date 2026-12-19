@@ -1,0 +1,746 @@
+[
+ {
+  "kin": [
+   "host",
+   "hospital",
+   "guest"
+  ],
+  "decoy": "ghost",
+  "root": [
+   null,
+   "*gʰóstis"
+  ]
+ },
+ {
+  "kin": [
+   "eight",
+   "octopus",
+   "octagon"
+  ],
+  "decoy": "weight",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "night",
+   "midnight",
+   "nocturnal"
+  ],
+  "decoy": "knight",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "mother",
+   "material",
+   "matriarch"
+  ],
+  "decoy": "smother",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "name",
+   "noun",
+   "pronoun"
+  ],
+  "decoy": "pronounce",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "cow",
+   "beef",
+   "bovine"
+  ],
+  "decoy": "ovine",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "star",
+   "disaster",
+   "astral"
+  ],
+  "decoy": "start",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "vodka",
+   "otter",
+   "whiskey"
+  ],
+  "decoy": "utter",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "center",
+   "central",
+   "epicentre"
+  ],
+  "decoy": "enter",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "home",
+   "hamlet",
+   "haunt"
+  ],
+  "decoy": "aunt",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "strong",
+   "strength",
+   "string"
+  ],
+  "decoy": "strict",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "sentence",
+   "scent",
+   "sensible"
+  ],
+  "decoy": "ascent",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "train",
+   "tractor",
+   "extract"
+  ],
+  "decoy": "strain",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "garden",
+   "yard",
+   "girdle"
+  ],
+  "decoy": "guard",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "river",
+   "arrive",
+   "rival"
+  ],
+  "decoy": "driver",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "flat",
+   "plane",
+   "place"
+  ],
+  "decoy": "planet",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "right",
+   "regular",
+   "rectangle"
+  ],
+  "decoy": "bright",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "heart",
+   "courage",
+   "cardiac"
+  ],
+  "decoy": "hearth",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "mouse",
+   "muscle",
+   "mussel"
+  ],
+  "decoy": "muster",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "tooth",
+   "dentist",
+   "dental"
+  ],
+  "decoy": "dent",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "foot",
+   "pedal",
+   "pedestrian"
+  ],
+  "decoy": "pedagogue",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "three",
+   "trio",
+   "trinity"
+  ],
+  "decoy": "trick",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "salt",
+   "salad",
+   "salary"
+  ],
+  "decoy": "sally",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "food",
+   "foster",
+   "pantry"
+  ],
+  "decoy": "foot",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "king",
+   "kin",
+   "kind"
+  ],
+  "decoy": "kink",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "kind",
+   "gender",
+   "generous"
+  ],
+  "decoy": "ginger",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "egg",
+   "oval",
+   "ovary"
+  ],
+  "decoy": "ovation",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "diary",
+   "journal",
+   "dismal"
+  ],
+  "decoy": "day",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "whole",
+   "holy",
+   "health"
+  ],
+  "decoy": "hole",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "sun",
+   "solar",
+   "south"
+  ],
+  "decoy": "son",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "yoke",
+   "join",
+   "junction"
+  ],
+  "decoy": "joke",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "ten",
+   "decade",
+   "thirteen"
+  ],
+  "decoy": "dice",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "hound",
+   "canine",
+   "kennel"
+  ],
+  "decoy": "canal",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "tree",
+   "truth",
+   "betroth"
+  ],
+  "decoy": "treat",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "wise",
+   "idea",
+   "history"
+  ],
+  "decoy": "widow",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "sit",
+   "seat",
+   "saddle"
+  ],
+  "decoy": "sight",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "red",
+   "ruby",
+   "rust"
+  ],
+  "decoy": "read",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "yellow",
+   "gold",
+   "gall"
+  ],
+  "decoy": "glove",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "nose",
+   "nasal",
+   "nostril"
+  ],
+  "decoy": "noise",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "tongue",
+   "language",
+   "lingo"
+  ],
+  "decoy": "longing",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "know",
+   "cunning",
+   "notion"
+  ],
+  "decoy": "knot",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "hundred",
+   "century",
+   "cent"
+  ],
+  "decoy": "scent",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "stand",
+   "state",
+   "distance"
+  ],
+  "decoy": "dance",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "water",
+   "wet",
+   "wash"
+  ],
+  "decoy": "waiter",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "new",
+   "novel",
+   "novice"
+  ],
+  "decoy": "knave",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "two",
+   "twin",
+   "dual"
+  ],
+  "decoy": "tweet",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "mind",
+   "mental",
+   "mention"
+  ],
+  "decoy": "mint",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "wolf",
+   "lupine",
+   "werewolf"
+  ],
+  "decoy": "wool",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "bear",
+   "birth",
+   "burden"
+  ],
+  "decoy": "beard",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "brother",
+   "fraternal",
+   "friar"
+  ],
+  "decoy": "broth",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "daughter",
+   "dairy",
+   "dug"
+  ],
+  "decoy": "doughnut",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "salt",
+   "salami",
+   "sauce"
+  ],
+  "decoy": "saucer",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "slug",
+   "slaughter",
+   "onslaught"
+  ],
+  "decoy": "laughter",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "obligation",
+   "ally",
+   "alliance"
+  ],
+  "decoy": "dalliance",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "castle",
+   "forecastle",
+   "castling"
+  ],
+  "decoy": "forecast",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "range",
+   "earring",
+   "ringtone"
+  ],
+  "decoy": "orange",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "republic",
+   "reality",
+   "realtor"
+  ],
+  "decoy": "public",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "relax",
+   "relish",
+   "slake"
+  ],
+  "decoy": "lake",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "grain",
+   "kernel",
+   "granite"
+  ],
+  "decoy": "rain",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "master",
+   "mayor",
+   "majority"
+  ],
+  "decoy": "aster",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "tone",
+   "tetanus",
+   "overtone"
+  ],
+  "decoy": "stone",
+  "root": [
+   null,
+   null
+  ]
+ },
+ {
+  "kin": [
+   "lock",
+   "gridlock",
+   "forelock"
+  ],
+  "decoy": "clock",
+  "root": [
+   null,
+   null
+  ]
+ }
+]
